@@ -113,7 +113,7 @@ The product page and the operator's winter overview page both list it from $1,04
 
 **Best for:** active visitors who want a private guided climb and are fine with a longer, more physical day.
 
-Alaska Helicopter Tours runs {{< gyg-link tour="412355" >}}Glacier Ice Climbing{{< /gyg-link >}} in winter from December 15 to March 31, on a glacier face or a frozen waterfall. The trip lasts four hours, including a flight of about 25 minutes, and every booking is private, with its own guides and climbing setup. The operator lists the winter version from $1,299 and marks it "available on request", so you book by asking for your date. No climbing experience is needed, and boots, crampons, helmet, harness, ropes, ice tools, instruction and trail snacks are included.
+Alaska Helicopter Tours runs {{< gyg-link tour="412355" >}}Glacier Ice Climbing{{< /gyg-link >}} in winter from December 15 to March 31, on a glacier face or a frozen waterfall. The trip lasts four hours, including a flight of about 25 minutes, and every booking is private, with its own guides and climbing setup. The operator lists the winter version <a href="https://www.alaskahelicoptertours.com/glacier-ice-climbing/" target="_blank" rel="nofollow noopener">from $1,299</a> and marks it "available on request", so you book by asking for your date. No climbing experience is needed, and boots, crampons, helmet, harness, ropes, ice tools, instruction and trail snacks are included.
 
 On GetYourGuide the same climb is the {{< gyg-link tour="412355" >}}Knik Glacier Helicopter and Ice Climbing Tour{{< /gyg-link >}} at $1,416. It has no reviews there yet, so confirm the details with the operator when you book. [Our breakdown of the ice-climbing tour](/tours/anchorage-knik-glacier-helicopter-and-ice-climbing-tour/) covers what the listing includes, and our [first-timer's guide to winter ice climbing](/guides/glacier-ice-climbing-by-helicopter-near-anchorage-winter-beginners/) compares the two operators on age, fitness and gear.
 
@@ -154,13 +154,13 @@ The guided walk suits you best if you would still enjoy the day when no cave is 
 
 ### November: year-round landings, no specialist tours yet
 
-November brings colder temperatures, snow and quickly shortening days. The year-round Knik flights still run, subject to weather and the dates on the calendar. The dedicated winter products start later: Outbound's ice-cave tour in December, and the guided glacier walk and ice climbing on December 15.
+November brings [colder temperatures, snow and quickly shortening days](https://www.anchorage.net/plan-your-trip/things-to-know/weather/). The year-round Knik flights still run, subject to weather and the dates on the calendar. The dedicated winter products start later: Outbound's ice-cave tour in December, and the guided glacier walk and ice climbing on December 15.
 
 **How to plan it:** book a standard Knik landing or a multi-landing tour and keep your schedule flexible.
 
 ### December: ice-cave season begins, with the shortest days
 
-Outbound's ice-cave tours start in December, and Alaska Helicopter Tours' Winter Glacier Exploration and ice climbing start on December 15. December also has the least daylight: on the December 21 solstice, Anchorage gets about 5 hours 28 minutes between sunrise (about 10:13 a.m.) and sunset (about 3:41 p.m.).
+Outbound's ice-cave tours start in December, and Alaska Helicopter Tours' Winter Glacier Exploration and ice climbing start on December 15. December also has the least daylight: on the [December 21 solstice](https://www.alaska.org/advice/shortest-day-in-alaska), Anchorage gets about 5 hours 28 minutes between sunrise (about 10:13 a.m.) and sunset (about 3:41 p.m.).
 
 **How to plan it:** book a midday slot, plan your drive with care and don't schedule a helicopter trip right after a flight arrives.
 
@@ -186,7 +186,7 @@ The operators' published starting prices for winter 2026–27 fall into three gr
 | **About $600 to $775 per person** | The ice-cave tour or the three-landing {{< gyg-link tour="412333" >}}Grand Knik{{< /gyg-link >}} | A longer trip, more stops or a guided cave visit |
 | **About $1,050 and up** | Winter Glacier Exploration, Outbound's half-day ice climbing ($1,099) or private ice climbing ($1,299 direct, $1,416 on GetYourGuide) | Guides, equipment, more time on the ice and, for climbing, instruction |
 
-These are not package quotes. Transport from Anchorage, an extra landing, a private upgrade, tips and any passenger-weight surcharge can change the total. If two of you are going, compare the full final price for two instead of the "from" figure. A solo traveler should ask first: Outbound requires a two-guest minimum on every tour and will try to add a single guest to an existing booking.
+These are not package quotes. Transport from Anchorage, an extra landing, a private upgrade, tips and any passenger-weight surcharge can change the total. If two of you are going, compare the full final price for two instead of the "from" figure. A solo traveler should ask first: Outbound requires a [two-guest minimum on every tour](https://www.alaska.org/detail/outbound-heli-adventures-winter-tours) and will try to add a single guest to an existing booking.
 
 Before you pay, go through the costs that sit outside the headline price:
 
@@ -314,7 +314,7 @@ For a fuller packing list, see our [guide to what to wear on an Alaska glacier h
 
 ## Snowshoes, microspikes or crampons?
 
-*Snowshoeing* next to a helicopter tour can mean two things: a hike planned around snowshoes, or simply the gear a guide hands out so the group can walk in deep snow. On Winter Glacier Exploration it is the second. Alaska Helicopter Tours supplies microspikes or snowshoes depending on the snow, with trekking poles and helmets when needed, and does not promise snowshoes on every departure. Alaska.org lists a separate Heli-Snowshoeing trip with this operator, but it does not appear on the operator's current winter menu, so ask what is on sale for your dates if a snowshoe hike is the point of your trip.
+*Snowshoeing* next to a helicopter tour can mean two things: a hike planned around snowshoes, or simply the gear a guide hands out so the group can walk in deep snow. On Winter Glacier Exploration it is the second. Alaska Helicopter Tours supplies microspikes or snowshoes depending on the snow, with trekking poles and helmets when needed, and does not promise snowshoes on every departure. [Alaska.org lists a separate Heli-Snowshoeing trip](https://www.alaska.org/detail/alaska-helicopter-tours) with this operator, but it does not appear on the operator's current winter menu, so ask what is on sale for your dates if a snowshoe hike is the point of your trip.
 
 | Gear | What it does | When a guide uses it |
 |---|---|---|
@@ -392,7 +392,7 @@ Some standard glacier landings and the guided glacier walk are sold for all ages
 
 ### What if my helicopter tour is canceled because of snow or wind?
 
-The policy depends on the operator and the booking platform. Alaska Helicopter Tours and Outbound both try to reschedule weather-canceled flights and refund you when they can't. Read your booking terms, because not every cancellation follows the same rules.
+The policy depends on the operator and the booking platform. Alaska Helicopter Tours and Outbound both try to [reschedule weather-canceled flights](https://www.alaskahelicoptertours.com/planning-guide/) and refund you when they can't. Read your booking terms, because not every cancellation follows the same rules.
 
 ### Is February better than December for a winter glacier flight?
 
@@ -434,20 +434,3 @@ Ask the seller or operator:
 ---
 
 *How we checked: tour descriptions, starting prices and season dates were read on November 2, 2026 from the operators' websites and on GetYourGuide; the ice-climbing, ice-cave and minimum-group details were rechecked on November 4, 2026. We have not taken or inspected these tours ourselves. Dates, routes, ice formations, prices and inclusions can change. Some booking links on this website earn us a commission, at no extra cost to you.*
-
-### Sources and further reading
-
-- [Alaska Helicopter Tours: Glacier Tours](https://www.alaskahelicoptertours.com/glacier-tours/)
-- [Alaska Helicopter Tours: Winter Glacier Exploration](https://www.alaskahelicoptertours.com/winter-glacier-exploration/)
-- [Alaska Helicopter Tours: Glacier Ice Climbing](https://www.alaskahelicoptertours.com/glacier-ice-climbing/)
-- [Alaska Helicopter Tours: Winter Tours](https://www.alaskahelicoptertours.com/winter/)
-- [Alaska Helicopter Tours: Planning Guide and Weather Policy](https://www.alaskahelicoptertours.com/planning-guide/)
-- [Outbound Heli Adventures: Knik Glacier Explorer](https://outboundheli.com/knik-glacier-explorer/)
-- [Outbound Heli Adventures: Winter Ice Cave Adventure](https://outboundheli.com/winter-ice-cave-adventure/)
-- [Outbound Heli Adventures: Knik Glacier Ice Climbing](https://outboundheli.com/ice-climbing/)
-- [National Park Service: Glacier Ice Caves on Root and Kennicott Glaciers](https://www.nps.gov/articles/000/glacier-ice-caves-on-root-and-kennicott-glaciers-within-wrangell-st-elias-national-park-and-preserve.htm)
-- [National Park Service: Falling Ice, Glacier Bay](https://www.nps.gov/glba/planyourvisit/falling-ice.htm)
-- [Alaska.org: Alaska Helicopter Tours](https://www.alaska.org/detail/alaska-helicopter-tours)
-- [Alaska.org: Outbound Heli Adventures Winter Tours](https://www.alaska.org/detail/outbound-heli-adventures-winter-tours)
-- [Alaska.org: Shortest Day in Alaska](https://www.alaska.org/advice/shortest-day-in-alaska)
-- [Visit Anchorage: Seasonal Weather](https://www.anchorage.net/plan-your-trip/things-to-know/weather/)

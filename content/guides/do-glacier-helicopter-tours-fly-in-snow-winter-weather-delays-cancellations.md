@@ -38,8 +38,6 @@ Operator policies were checked on November 15, 2026, from their own published pa
 
 These are planning guides and are not operating limits. You can't tell whether a flight will go from snowfall totals or the temperature in a weather app. Alaska Helicopter Tours and Alpine Air both list wind, fog, low cloud and icing as reasons to delay or cancel. Alaska Helicopter Tours names its own no-fly limits: icing, gust spreads of 15 knots or more, and sustained winds over 30 knots. The FAA also treats visibility, hazardous weather and icing limits as key flying decisions.
 
-Official references: [Alaska Helicopter Tours weather policy](https://www.alaskahelicoptertours.com/planning-guide/), [Alpine Air FAQ](https://alpineairalaska.com/faq/) and the [FAA's Aeronautical Information Manual: Safety of Flight](https://www.faa.gov/air_traffic/publications/aim_html/chap7_section_1.html).
-
 ## Can helicopters fly while it is snowing?
 
 Sometimes. The useful question is whether the pilot can safely fly this sightseeing route in today's conditions, which snow alone doesn't settle.
@@ -106,7 +104,7 @@ You don't need to read an icing chart. You do need to accept a no-go decision ev
 
 ### 5. Winter daylight and the weather window
 
-Short daylight makes a delay harder to absorb. On December 21, 2026, Anchorage gets about 5 hours 28 minutes of daylight, with sunrise around 10:13 a.m. and sunset around 3:41 p.m. Times differ slightly by exact location and the mountain horizon. Source: [timeanddate, Anchorage, December 2026](https://www.timeanddate.com/sun/usa/anchorage?month=12).
+Short daylight makes a delay harder to absorb. On December 21, 2026, Anchorage gets about [5 hours 28 minutes of daylight](https://www.timeanddate.com/sun/usa/anchorage?month=12), with sunrise around 10:13 a.m. and sunset around 3:41 p.m. Times differ slightly by exact location and the mountain horizon.
 
 If a midday landing is delayed several hours in December, an afternoon departure may no longer be possible. Alaska Helicopter Tours says its winter flights run only in the limited daylight, with no early-morning or late-afternoon departures.
 
@@ -121,8 +119,6 @@ All three operators below publish a refund or a new date when they cancel for we
 | Alaska Helicopter Tours | Tries to reschedule; if it can't, a 100% refund | Bookings made through an agent or reseller are refunded to that agent first |
 | Outbound Heli Adventures | Weather or other operator cancellations get a full refund | How a reseller booking is refunded, and how fast |
 | Alpine Air Alaska | A new time or day, or a full refund | Whether your booking is a standard flight or a special package |
-
-Operator policies: [Alaska Helicopter Tours planning guide](https://www.alaskahelicoptertours.com/planning-guide/) · [Outbound Heli FAQ](https://outboundheli.com/faqs/) · [Alpine Air FAQ](https://alpineairalaska.com/faq/).
 
 A weather-refund promise doesn't make every cancellation you ask for refundable. Read the next section before you cancel a tour yourself.
 
@@ -305,9 +301,7 @@ With one full day, a glacier flight can still work, but it depends on the weathe
 
 ### Do Alaska glacier helicopter tours operate year-round?
 
-Some do. Alaska Helicopter Tours' Palmer flights, Outbound Heli Adventures and Alpine Air Alaska's sightseeing and glacier landings all run year-round (Alpine Air closes on Christmas and Thanksgiving), but not every special trip runs every month. Check the tour itself and its booking calendar.
-
-Sources: [Alaska Helicopter Tours](https://www.alaskahelicoptertours.com/glacier-tours/), [Outbound Heli](https://outboundheli.com/faqs/), [Alpine Air](https://alpineairalaska.com/faq/).
+Some do. [Alaska Helicopter Tours' Palmer flights](https://www.alaskahelicoptertours.com/glacier-tours/), Outbound Heli Adventures and Alpine Air Alaska's sightseeing and glacier landings all run year-round (Alpine Air closes on Christmas and Thanksgiving), but not every special trip runs every month. Check the tour itself and its booking calendar.
 
 ### Will my helicopter tour be cancelled if it snows?
 
@@ -370,17 +364,5 @@ To give a winter flight the best chance of fitting your trip:
 - Wait for the operator's weather decision instead of canceling on a forecast.
 
 Ready to choose a tour? Start with our [winter glacier helicopter tours from Anchorage](/guides/winter-glacier-helicopter-tours-from-anchorage/) comparison. For specific trips, see our [Knik Glacier winter landing guide](/guides/knik-glacier-helicopter-tours-in-winter/), [winter tour prices](/guides/winter-helicopter-tour-prices-near-anchorage/) and [winter transportation guide](/guides/anchorage-glacier-helicopter-tours-with-transportation-winter-shuttle-pickup-guide/).
-
-## Sources and further reading
-
-Operator, aviation and daylight sources behind this guide, checked on November 15, 2026. Recheck them before relying on prices, operating dates or terms.
-
-1. **Alaska Helicopter Tours**, [Travel Tips & Planning Guide](https://www.alaskahelicoptertours.com/planning-guide/): weather limits (icing, 15-knot gust spreads, 30-knot sustained winds), weather cancellations, visibility reschedules with trip protection, customer cancellation and winter daylight departures.
-2. **Alaska Helicopter Tours**, [Glacier Tours](https://www.alaskahelicoptertours.com/glacier-tours/): year-round Palmer glacier tours.
-3. **Outbound Heli Adventures**, [FAQs](https://outboundheli.com/faqs/): year-round flights, day-of weather calls, cancellation and rescheduling terms, check-in times.
-4. **Alpine Air Alaska**, [FAQs](https://alpineairalaska.com/faq/): year-round flights except Christmas and Thanksgiving, weather cancellations, customer cancellation terms.
-5. **Federal Aviation Administration**, [Aeronautical Information Manual: Safety of Flight](https://www.faa.gov/air_traffic/publications/aim_html/chap7_section_1.html): flying weather hazards and pilot decisions.
-6. **National Weather Service**, [Alaska Aviation Weather Unit](https://www.weather.gov/aawu): Alaska cloud, visibility, wind, turbulence and icing products.
-7. **timeanddate**, [Anchorage Sunrise and Sunset, December 2026](https://www.timeanddate.com/sun/usa/anchorage?month=12): December daylight times.
 
 *Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. Booking and weather decisions rest with the operator under its current terms.*

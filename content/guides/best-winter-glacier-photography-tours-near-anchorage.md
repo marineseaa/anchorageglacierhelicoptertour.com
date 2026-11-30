@@ -53,7 +53,7 @@ Compare the totals in our guide to [winter helicopter tour prices near Anchorage
 
 **Best for:** travelers who want several compositions, aerial patterns and a mix of glacier and mountain scenery.
 
-Outbound Heli Adventures' {{< viator-link code="329560P6" >}}Chugach Explorer{{< /viator-link >}} leaves from Palmer, about a 45-minute drive from Anchorage in normal conditions. Outbound advertises about 50 minutes of flying, two landings with an optional third, and about 1 hour 50 minutes overall, from $574 per person on its own site.
+Outbound Heli Adventures' {{< viator-link code="329560P6" >}}Chugach Explorer{{< /viator-link >}} leaves from Palmer, about a 45-minute drive from Anchorage in normal conditions. Outbound advertises about 50 minutes of flying, two landings with an optional third, and about 1 hour 50 minutes overall, from $574 per person on <a href="https://outboundheli.com/chugach-explorer/" target="_blank" rel="nofollow noopener">its own site</a>.
 
 For a photographer, the flight gives you different scales and subjects:
 
@@ -71,7 +71,7 @@ In winter, deep snow can stop the helicopter landing on the glacier itself. Outb
 
 **Best for:** visitors who want more variety than a single-landing Knik tour.
 
-Alaska Helicopter Tours advertises the {{< gyg-link tour="412333" >}}Grand Knik Glacier Experience{{< /gyg-link >}} year-round, with three remote landings, about two hours overall and about 45 minutes of flying, from $749 per person on its own site.
+Alaska Helicopter Tours advertises the {{< gyg-link tour="412333" >}}Grand Knik Glacier Experience{{< /gyg-link >}} year-round, with three remote landings, about two hours overall and about 45 minutes of flying, from $749 per person on <a href="https://www.alaskahelicoptertours.com/glacier-tours/" target="_blank" rel="nofollow noopener">its own site</a>.
 
 Three stops help because strong images usually come from changing the foreground, the distance and the angle; another frame of the same wide panorama adds little. A landing on or near the glacier suits close textures and blue ice. An alpine ridge shows the glacier system as a whole. A change in height or direction also changes how the low winter sun throws shadows across the snow.
 
@@ -90,7 +90,7 @@ For a comparison of what each Knik flight costs and includes, see [single Knik l
 Two established operators fly single-landing tours from the Palmer area:
 
 - **Alaska Helicopter Tours, {{< gyg-link tour="147264" >}}Knik Glacier Landing{{< /gyg-link >}}:** from $479 per person on the operator's site, about one hour overall, around 30 minutes in the air and one landing.
-- **Outbound Heli, {{< gyg-link tour="492083" >}}Knik Glacier Explorer{{< /gyg-link >}}:** from $459 per person on the operator's site, about 90 minutes overall, including about 40 minutes of flying and one glacier-area stop.
+- **Outbound Heli, {{< gyg-link tour="492083" >}}Knik Glacier Explorer{{< /gyg-link >}}:** from $459 per person on <a href="https://outboundheli.com/knik-glacier-explorer/" target="_blank" rel="nofollow noopener">the operator's site</a>, about 90 minutes overall, including about 40 minutes of flying and one glacier-area stop.
 
 If you carry a camera, the difference matters. Both give you aerial views and time on the ground, and the longer tour gives you more time in the setting overall. A longer tour does not automatically mean a longer photo stop, so ask the operator how long passengers usually spend outside and how conditions change that.
 
@@ -109,12 +109,12 @@ Our [Knik Glacier winter helicopter guide](/guides/knik-glacier-helicopter-tours
 Alpine Air Alaska flies from Girdwood, south of Anchorage, and advertises several year-round helicopter flights:
 
 - The {{< viator-link code="85337P1" >}}30-minute Flightseeing Tour{{< /viator-link >}} gives you aerial glacier and mountain views without a landing. It suits you if you want aerial scenery with little time to spare, or would rather not walk on ice. It sells on Viator at US$459, rated 5.0 from 15+ reviews.
-- The one-hour {{< viator-link code="85337P4" >}}Glacier Landing Tour{{< /viator-link >}} adds a stop on a glacier. Alpine Air's own page says about 20 minutes on the ice, while the Viator listing says 30, so ask which applies on your date.
+- The one-hour {{< viator-link code="85337P4" >}}Glacier Landing Tour{{< /viator-link >}} adds a stop on a glacier. <a href="https://alpineairalaska.com/girdwood/flightseeing/glacier-landing-tour/" target="_blank" rel="nofollow noopener">Alpine Air's own page</a> says about 20 minutes on the ice, while the Viator listing says 30, so ask which applies on your date.
 - The 1.5-hour <a href="https://alpineairalaska.com/girdwood/flightseeing/glacier-discovery-tour/" target="_blank" rel="nofollow noopener">Glacier Discovery Tour</a> makes two landings: one on a glacier and one on a mountain ridge or by a lake, chosen by the pilot. It is not sold on GetYourGuide or Viator.
 
 For a photographer, the two-stop tour gives you the most variety. The glacier gives you close texture, and the ridge or lakeside stop adds new lines, scale and backgrounds. The short flightseeing tour suits you if you mostly want aerial pictures and are comfortable shooting through the aircraft's windows while it moves.
 
-Alpine Air's own description ties the bright blue glacier pools to spring and summer. In December or January, expect snow, ice, mountain relief and changing light, with no promise of bright-blue water.
+Alpine Air's own description ties <a href="https://alpineairalaska.com/girdwood/flightseeing/thirty-minute-flightseeing-tour/" target="_blank" rel="nofollow noopener">the bright blue glacier pools</a> to spring and summer. In December or January, expect snow, ice, mountain relief and changing light, with no promise of bright-blue water.
 
 **Book it:** {{< viator-link code="85337P4" >}}Glacier Landing Tour on Viator{{< /viator-link >}} · {{< viator-link code="85337P1" >}}30-minute flightseeing on Viator{{< /viator-link >}} · <a href="https://alpineairalaska.com/girdwood/flightseeing/glacier-discovery-tour/" target="_blank" rel="nofollow noopener">Glacier Discovery on Alpine Air's site</a>.
 
@@ -443,17 +443,5 @@ The operator decides on weather and safety. Many offer a new date or a refund wh
 For first-time winter visitors, a standard Knik Glacier landing such as the {{< gyg-link tour="147264" >}}Knik Glacier Landing{{< /gyg-link >}} balances cost, aerial views and a chance to photograph the glacier from the ground. If you want variety and strong compositions, compare the {{< viator-link code="329560P6" >}}Chugach Explorer{{< /viator-link >}} with the {{< gyg-link tour="412333" >}}Grand Knik{{< /gyg-link >}}. If you are staying in Girdwood, look at Alpine Air's Glacier Discovery Tour for a glacier landing plus a ridge or lakeside stop.
 
 The pictures you remember may have no blue pools in them at all. Expect huge white icefields, long blue shadows, sculpted ice and mountain scale. Book for those, keep your plans flexible, travel light and leave every safety call to the pilot and guide. Check dates for your flight in the GetYourGuide or Viator calendar, because winter schedules can change.
-
-## Sources and booking verification
-
-Tour formats and starting prices were read on these operator pages in November 2026, and GetYourGuide and Viator prices and ratings were checked the same month. None of them is a live booking quote, so check your date before you travel.
-
-1. [Alaska Helicopter Tours: Glacier Tours](https://www.alaskahelicoptertours.com/glacier-tours/): year-round Knik Glacier Landing and Grand Knik formats, published prices, safety and weather guidance.
-2. [Outbound Heli Adventures: Chugach Explorer](https://outboundheli.com/chugach-explorer/): year-round two-landing flight, starting price, private upgrade, winter landing sites, photography and doors-off flying.
-3. [Outbound Heli Adventures: Knik Glacier Explorer](https://outboundheli.com/knik-glacier-explorer/): tour length, starting price and winter landing alternatives.
-4. [Alpine Air: Glacier Discovery](https://alpineairalaska.com/girdwood/flightseeing/glacier-discovery-tour/): Girdwood departure, year-round two-landing route.
-5. [Alpine Air: Glacier Landing](https://alpineairalaska.com/girdwood/flightseeing/glacier-landing-tour/) and [30-Minute Flightseeing](https://alpineairalaska.com/girdwood/flightseeing/thirty-minute-flightseeing-tour/): tour formats, time on the ice and the seasons for blue pools.
-6. [Alaska Helicopter Tours: Winter Glacier Exploration](https://www.alaskahelicoptertours.com/winter-glacier-exploration/): December 15 to March 14 season, starting price and the ice-cave caveat.
-7. [Alaska.org: Glacier Photography in Alaska](https://www.alaska.org/blog/glacier-photography-in-alaska-18-scenes-worth-chasing): photo ideas from the air and on the ground; its examples come from across Alaska and all seasons, not winter at Knik Glacier.
 
 *Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

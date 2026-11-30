@@ -37,8 +37,6 @@ The first three are the winter helicopter-and-dog combinations. The last two are
 
 Our pick on GetYourGuide for the road-access ride is the {{< gyg-link tour="416041" >}}Willow: Traditional Alaskan Dog Sledding Ride{{< /gyg-link >}} (4.9/5 from more than 35 reviews), Alaskan Husky Adventures' sled ride sold through GetYourGuide. Outbound sells its winter packages direct; the Dog Mushing & Glaciers trip also appears on GetYourGuide as {{< gyg-link tour="490542" >}}Palmer: "Dogs and Glaciers" Sledding and Helicopter Tour{{< /gyg-link >}}, listed at about $1,200 with no reviews yet, so compare it against the $999 direct price.
 
-**Operator pages:** [Outbound Heli Dog Sled Adventures](https://outboundheli.com/dogsledding/) · [Snowhook Winter Tours](https://www.snowhookadventureguidesofalaska.com/winter-tours) · [Alaska Helicopter Tours Glacier Dogsledding](https://www.alaskahelicoptertours.com/glacier-dogsledding/) · [Alaskan Husky Adventures Winter](https://akhusky.dog/winter).
-
 ## Winter helicopter dog sledding vs summer glacier dog sledding
 
 Picture "Alaska helicopter dog sledding" and you probably see a helicopter landing on a snowfield and dropping you at a camp where sled dogs live high on the ice. That tour is real, and it runs in summer.
@@ -55,7 +53,7 @@ Winter turns it around. Once snow covers the ground trails around Willow and Big
 
 **3. Helicopter, mushing and a glacier landing.** You visit the dogs and make a second helicopter stop on glacier ice. These are two separate parts of the day, and the dogs do not come to the glacier.
 
-Outbound Heli Adventures says this plainly in its FAQ: it does not currently offer dog sledding on a glacier, and a glacier landing can be added to the dog-sled trip. Its winter tour is a kennel visit by air, sold as one.
+Outbound Heli Adventures says this plainly [in its FAQ](https://outboundheli.com/faqs/): it does not currently offer dog sledding on a glacier, and a glacier landing can be added to the dog-sled trip. Its winter tour is a kennel visit by air, sold as one.
 
 Before you book for December, January or February, ask the operator one question: *"Will the dogs be on a glacier, or will the helicopter take us to a separate kennel and trail?"* The answer tells you what your day will look like.
 
@@ -65,7 +63,7 @@ Before you book for December, January or February, ask the operator one question
 
 [Outbound Heli Adventures](https://outboundheli.com/dogsledding/) sells a year-round helicopter-and-mushing tour from its base in Palmer, northeast of Anchorage. The flight follows the Knik River valley past Pioneer Peak toward Big Lake and The Dogstead, the working kennel of Iditarod musher Nic Petit.
 
-On the ground the day turns to the dogs. You learn about mushing, meet the team, help get the dogs ready and go for a ride. With enough snow the ride is on a traditional dog sled; in the warmer months Outbound uses a purpose-built wheeled cart.
+On the ground the day turns to the dogs. You learn about mushing, meet the team, help get the dogs ready and go for a ride. With enough snow the ride is on a traditional dog sled; in the warmer months Outbound uses a [purpose-built wheeled cart](https://outboundheli.com/sled-dog-tour/).
 
 ### What's included in the Dog Mushing Adventure
 
@@ -383,7 +381,7 @@ Pick it if your main goal is time with sled dogs and you would rather spend on a
 
 ### Wait for summer
 
-Do this if you have your heart set on landing at a sled-dog camp on a glacier and riding there. The Anchorage-area glacier dog camps run from May to August, and no winter package recreates that setting.
+Do this if you have your heart set on landing at a sled-dog camp on a glacier and riding there. The Anchorage-area [glacier dog camps](https://www.alaska.org/destination/anchorage/glacier-dog-sledding) run from May to August, and no winter package recreates that setting.
 
 ## Frequently asked questions
 
@@ -459,16 +457,5 @@ Whichever you pick, get the operator to confirm six things: the winter dates, sl
 - [Knik Glacier Helicopter Tours in Winter](/guides/knik-glacier-helicopter-tours-in-winter/)
 - [Winter Helicopter Tour Prices near Anchorage](/guides/winter-helicopter-tour-prices-near-anchorage/)
 - [Winter Shuttle and Pickup Guide for Anchorage Glacier Flights](/guides/anchorage-glacier-helicopter-tours-with-transportation-winter-shuttle-pickup-guide/)
-
-## Sources and price checks
-
-- [Outbound Heli Adventures: Alaska Dog Sled Tours](https://outboundheli.com/dogsledding/): the year-round Dog Mushing Adventure from $699, the Dog Mushing & Glaciers package from $999 and its January 1 to May 14 and September 16 to December 31 dates, trip lengths, Palmer departure, shuttle and two-guest minimum.
-- [Outbound Heli Adventures: FAQs](https://outboundheli.com/faqs/): no dog sledding on a glacier; a glacier landing can be added.
-- [Outbound Heli Adventures: Sled Dog Tour](https://outboundheli.com/sled-dog-tour/): what the winter kennel visit involves and what to wear.
-- [Snowhook Adventure Guides of Alaska: Winter Tours](https://www.snowhookadventureguidesofalaska.com/winter-tours): Winter Fly & Ride price, Anchorage departure and length; road-access sled rides from $150.
-- [Alaska Helicopter Tours: Glacier Dogsledding](https://www.alaskahelicoptertours.com/glacier-dogsledding/): $749 and $849 starting prices and the May 1 to August 31 season.
-- [Alaskan Husky Adventures: Winter](https://akhusky.dog/winter): winter sled-ride prices, ages, ride length and November to April season; Mush Your Own Team in January and February.
-- [Visit Anchorage: Dog Sledding](https://www.anchorage.net/winter/things-to-do/dog-sledding/): winter mushing around Anchorage.
-- [Alaska.org: Anchorage Glacier Dog Sledding](https://www.alaska.org/destination/anchorage/glacier-dog-sledding): the summer glacier dog-camp season.
 
 *Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

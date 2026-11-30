@@ -69,7 +69,7 @@ A standard glacier landing is the trip most people picture when they search for 
 
 On Alaska Helicopter Tours' {{< gyg-link tour="147264" >}}Knik Glacier Landing{{< /gyg-link >}}, the company publishes a one-hour itinerary with one planned landing and about 30 minutes of flightseeing. It sells the tour for all ages at a light activity level, within the aircraft and passenger rules.
 
-Outbound's {{< gyg-link tour="492083" >}}Knik Glacier Explorer{{< /gyg-link >}} is a 90-minute trip with about 40 minutes in the air and one stop. Outbound says its winter landings are often beside ice walls or ice cave formations. It also runs year-round, at an easy activity level.
+Outbound's {{< gyg-link tour="492083" >}}Knik Glacier Explorer{{< /gyg-link >}} is a 90-minute trip with <a href="https://outboundheli.com/knik-glacier-explorer/" target="_blank" rel="nofollow noopener">about 40 minutes in the air and one stop</a>. Outbound says its winter landings are often beside ice walls or ice cave formations. It also runs year-round, at an easy activity level.
 
 ### What will you see in winter?
 
@@ -211,8 +211,8 @@ For how the seasons compare across the year, see the [best time for an Anchorage
 
 These tours are sold as Anchorage trips, but neither leaves from a downtown Anchorage heliport:
 
-- **Alaska Helicopter Tours** uses Alaska Glacier Lodge, 29979 East Knik River Road, Palmer, AK 99645, for its glacier trips.
-- **Outbound Heli Adventures** lists its base as 3901 S Lindsey Circle, Unit F, Palmer, AK 99645.
+- **Alaska Helicopter Tours** uses Alaska Glacier Lodge, 29979 East Knik River Road, Palmer, AK 99645, for <a href="https://www.alaskahelicoptertours.com/glacier-tours/" target="_blank" rel="nofollow noopener">its glacier trips</a>.
+- **Outbound Heli Adventures** <a href="https://outboundheli.com/faqs/" target="_blank" rel="nofollow noopener">lists its base</a> as 3901 S Lindsey Circle, Unit F, Palmer, AK 99645.
 
 Both are outside the city, about 45 minutes to an hour's drive from Anchorage. Winter roads, traffic and where you start can add time, so treat the drive time as an estimate.
 
@@ -319,17 +319,5 @@ One question settles it: would you be happy with the day if you never went insid
 - {{< gyg-link tour="492083" >}}From Palmer: Knik Glacier Helicopter Tour{{< /gyg-link >}} (Outbound's Knik Glacier Explorer): year-round flight and landing, $520 on GetYourGuide, rated 4.9 from over 35 reviews.
 - <a href="https://outboundheli.com/winter-ice-cave-adventure/" target="_blank" rel="nofollow noopener">Winter Ice Cave Adventure</a> (Outbound Heli): dedicated ice cave trip, December to March, from $599 on the operator's site.
 - <a href="https://www.alaskahelicoptertours.com/winter-glacier-exploration/" target="_blank" rel="nofollow noopener">Winter Glacier Exploration</a> (Alaska Helicopter Tours): guided glacier walk, December 15 to March 14, from $1,049; ice cave formations not guaranteed.
-
-## Sources and checks
-
-These are the operator pages and official safety sources this comparison draws on, checked in November 2026. We compared the named products, not every private charter or custom flight, and did not check live availability for any date.
-
-- [Alaska Helicopter Tours: Glacier Tours](https://www.alaskahelicoptertours.com/glacier-tours/): one-landing and three-landing Knik flights, descriptions, starting prices and flight times.
-- [Alaska Helicopter Tours: Winter Glacier Exploration](https://www.alaskahelicoptertours.com/winter-glacier-exploration/): the December 15 to March 14 season, $1,049 starting price, walking distance, gear and the note that ice cave formations are not always available.
-- [Outbound Heli Adventures: Knik Glacier Explorer](https://outboundheli.com/knik-glacier-explorer/): year-round landing, winter features, price and length.
-- [Outbound Heli Adventures: Winter Ice Cave Adventure](https://outboundheli.com/winter-ice-cave-adventure/): December to March season, two-hour length, starting price, gear and two-passenger minimum.
-- [Outbound Heli Adventures: FAQ](https://outboundheli.com/faqs/): base address, guide gear, weather decisions, cave season and cancellations.
-- [US National Park Service: Glacier Ice Caves](https://www.nps.gov/articles/000/glacier-ice-caves.htm): how caves form and the hazards of falling ice and debris.
-- [US National Park Service: Glacier Bay falling ice](https://www.nps.gov/glba/planyourvisit/falling-ice.htm): cautions about unpredictable glacier ice and entering caves.
 
 *Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

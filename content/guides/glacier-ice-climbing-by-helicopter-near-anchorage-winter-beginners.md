@@ -177,7 +177,7 @@ If you travel in November and there are no climbing dates, Alaska Helicopter Tou
 
 ### December: winter scenery with short days
 
-Alaska Helicopter Tours' winter trip starts on December 15, and Outbound's half-day runs year-round. Late December has very short days: Anchorage gets about 5 hours 28 minutes of daylight at the solstice on December 21, 2026, and Palmer is similar, so a daytime start matters.
+Alaska Helicopter Tours' winter trip starts on December 15, and Outbound's half-day runs year-round. Late December has very short days: Anchorage gets about <a href="https://www.timeanddate.com/sun/usa/anchorage?month=12" target="_blank" rel="nofollow noopener">5 hours 28 minutes of daylight</a> at the solstice on December 21, 2026, and Palmer is similar, so a daytime start matters.
 
 The four-hour trip doesn't include your drive from Anchorage. Don't squeeze it between fixed appointments or before a flight home; leave time for the drive, check-in and weather changes.
 
@@ -274,7 +274,7 @@ For an active adult who wants to learn to climb, Outbound's $1,099 trip is the c
 
 ## Safety: what beginner-friendly does and doesn't mean
 
-A glacier moves and changes. Even in winter, snow can hide cracks and holes, ice can fall and steep ice is slippery. The National Park Service warns that snow bridges can hide crevasses, and that glacier ice and ice caves are dangerous. That is why the guides and the technical gear are there: this is not a hiking trail.
+A glacier moves and changes. Even in winter, snow can hide cracks and holes, ice can fall and steep ice is slippery. The National Park Service warns that <a href="https://www.nps.gov/articles/crevasses.htm" target="_blank" rel="nofollow noopener">snow bridges can hide crevasses</a>, and that glacier ice and ice caves are dangerous. That is why the guides and the technical gear are there: this is not a hiking trail.
 
 On a commercial tour, look for:
 
@@ -290,7 +290,7 @@ If a route is unsafe, the guide may pick other terrain, change the plan or cance
 
 ## What happens if the helicopter cannot fly?
 
-Low cloud, snow, wind, poor visibility, icing or conditions at the landing site can stop a winter flight. A sunny morning in Anchorage doesn't mean good flying weather in the mountains, and a snow forecast doesn't always cancel every flight.
+Low cloud, snow, wind, poor visibility, icing or conditions at the landing site can stop a winter flight. A sunny morning in Anchorage doesn't mean good <a href="https://www.weather.gov/aawu" target="_blank" rel="nofollow noopener">flying weather in the mountains</a>, and a snow forecast doesn't always cancel every flight.
 
 The pilot and the operator decide whether you fly. If the trip can't run, ask which of these they offer:
 
@@ -405,14 +405,3 @@ Explore the options: <a href="https://outboundheli.com/ice-climbing/" target="_b
 ---
 
 *How we checked: prices, ages, season dates and inclusions were read on the operators' websites on November 1, 2026, and Alaska Helicopter Tours' ice-climbing price and season were rechecked on November 7, 2026. We have not taken these tours ourselves. Rates, dates, product names, age rules and inclusions can change, and this guide compares published offers, not live availability. Some booking links on this website earn us a commission, at no extra cost to you.*
-
-## Sources and fact-checking notes
-
-1. <a href="https://outboundheli.com/ice-climbing/" target="_blank" rel="nofollow noopener">Outbound Heli Adventures, Ice Climbing</a> (operator): from $1,099; half-day of 3.5 hours; half-day year-round and full-day summer only; ages 16+; gear, fitness rules, shuttle, two-guest minimum and weather policy.
-2. <a href="https://www.alaskahelicoptertours.com/glacier-ice-climbing/" target="_blank" rel="nofollow noopener">Alaska Helicopter Tours, Glacier Ice Climbing</a> (operator): private four-hour winter trip from $1,299; December 15 to March 31; ages 13+; about 25 minutes of flying; gear and instruction; available on request.
-3. <a href="https://www.airtoursalaska.com/operators/alaska-helicopter-tours/?tour=335179" target="_blank" rel="nofollow noopener">Air Tours Alaska, Alaska Helicopter Tours listing</a> (third-party booking calendar checked in October 2026): winter ice-climbing dates shown December 15 to January 31, with February and March to be confirmed with the operator. This is a calendar snapshot; the operator sets the season.
-4. <a href="https://www.alaska.org/detail/alaska-helicopter-tours" target="_blank" rel="nofollow noopener">Alaska.org, Alaska Helicopter Tours listing</a> (directory): older winter price and season figures that may differ from the operator's current page.
-5. <a href="https://www.timeanddate.com/sun/usa/anchorage?month=12" target="_blank" rel="nofollow noopener">Time and Date, Anchorage sunrise and sunset, December 2026</a>: about 5 hours 28 minutes of daylight at the winter solstice.
-6. <a href="https://www.nps.gov/articles/crevasses.htm" target="_blank" rel="nofollow noopener">National Park Service, Crevasses</a>: how snow hides glacier cracks.
-7. <a href="https://www.nps.gov/glba/planyourvisit/falling-ice.htm" target="_blank" rel="nofollow noopener">National Park Service, Falling Ice</a>: general guidance on unstable ice walls and overhangs that applies to any glacier.
-8. <a href="https://www.weather.gov/aawu" target="_blank" rel="nofollow noopener">National Weather Service, Alaska Aviation Weather Unit</a>: aviation conditions, including turbulence, icing and visibility.

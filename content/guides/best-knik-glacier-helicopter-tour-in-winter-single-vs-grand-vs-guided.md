@@ -84,9 +84,9 @@ For more detail, see our review of [whether the Knik Glacier helicopter tour is 
 
 ## Option 2: Grand Knik, three stops and more viewpoints
 
-Alaska Helicopter Tours' {{< gyg-link tour="412333" >}}Grand Knik Glacier Experience{{< /gyg-link >}} is a two-hour trip with three remote landings and about 45 minutes of flying, from $749 per person on the operator's site. It leaves from the same Alaska Glacier Lodge as the single landing. On GetYourGuide it costs $762 and is rated 4.98 from 26 reviews.
+Alaska Helicopter Tours' {{< gyg-link tour="412333" >}}Grand Knik Glacier Experience{{< /gyg-link >}} is a two-hour trip with three remote landings and about 45 minutes of flying, from $749 per person on <a href="https://www.alaskahelicoptertours.com/glacier-tours/" target="_blank" rel="nofollow noopener">the operator's site</a>. It leaves from the same Alaska Glacier Lodge as the single landing. On GetYourGuide it costs $762 and is rated 4.98 from 26 reviews.
 
-You are paying for variety. Instead of one long stop, you get several views of the landscape. The operator describes stops on the glacier and on alpine ridges, and its own planning guide recommends Grand Knik for wide scenery and wildlife.
+You are paying for variety. Instead of one long stop, you get several views of the landscape. The operator describes stops on the glacier and on alpine ridges, and its own <a href="https://www.alaskahelicoptertours.com/planning-guide/" target="_blank" rel="nofollow noopener">planning guide</a> recommends Grand Knik for wide scenery and wildlife.
 
 Under winter snow, the different heights and angles stand out more. From a ridge the glacier looks like a pale ribbon down the valley; close up, its walls and folds fill the frame. Seeing both is the reason to book, even if not every stop is on the ice.
 
@@ -144,15 +144,15 @@ Before you choose between Alaska Helicopter Tours' flights, check the second ope
 
 ### Outbound Knik Glacier Explorer: one stop, longer advertised outing
 
-Outbound's {{< gyg-link tour="492083" >}}Knik Glacier Explorer{{< /gyg-link >}} starts at $459 on its own site and $520 on GetYourGuide, where it is rated 4.93 from 36 reviews. Outbound describes a 90-minute trip with about 40 minutes of flying and one landing by the glacier. That is ten more minutes of flying than Alaska Helicopter Tours' single landing for $20 less on the operators' own sites, although the two operators may count their times differently.
+Outbound's {{< gyg-link tour="492083" >}}Knik Glacier Explorer{{< /gyg-link >}} starts at $459 on its own site and $520 on GetYourGuide, where it is rated 4.93 from 36 reviews. <a href="https://outboundheli.com/knik-glacier-explorer/" target="_blank" rel="nofollow noopener">Outbound describes a 90-minute trip</a> with about 40 minutes of flying and one landing by the glacier. That is ten more minutes of flying than Alaska Helicopter Tours' single landing for $20 less on the operators' own sites, although the two operators may count their times differently.
 
 Outbound explains its winter landings clearly: deep snow can make the top of the glacier unsafe, so the pilot may land beside an ice wall, at the toe of the glacier or near a gorge or icy shore. That helps if you have seen photos of summer meltwater pools and wonder what February looks like.
 
-You can buy a private upgrade on Outbound's site; it isn't in the base fare. Its FAQ also sets a minimum of two paying guests per flight, so solo travelers should ask about joining another group.
+You can buy a private upgrade on Outbound's site; it isn't in the base fare. <a href="https://outboundheli.com/faqs/" target="_blank" rel="nofollow noopener">Its FAQ</a> also sets a minimum of two paying guests per flight, so solo travelers should ask about joining another group.
 
 ### Outbound Chugach Explorer: another way to buy multiple landings
 
-Outbound's {{< viator-link code="329560P6" >}}Chugach Explorer{{< /viator-link >}} starts at $574 on its own site, with a 1-hour-50-minute trip, about 50 minutes of flying, two landings and the option to add a third. It runs year-round. GetYourGuide doesn't sell it; on Viator it costs $649 and is rated 5.0 from 8 reviews, which is too few to tell you much yet.
+Outbound's {{< viator-link code="329560P6" >}}Chugach Explorer{{< /viator-link >}} starts at $574 on <a href="https://outboundheli.com/chugach-explorer/" target="_blank" rel="nofollow noopener">its own site</a>, with a 1-hour-50-minute trip, about 50 minutes of flying, two landings and the option to add a third. It runs year-round. GetYourGuide doesn't sell it; on Viator it costs $649 and is rated 5.0 from 8 reviews, which is too few to tell you much yet.
 
 It suits you if Grand Knik's price feels high but you want more than one stop. It is a different product: two landings against Grand Knik's three, another operator and flight plan, and possibly different transport, helicopters and booking terms. Price and confirm the optional third landing separately; a private flight costs $350 more.
 
@@ -359,14 +359,3 @@ Check the dates, the final price and the cancellation policy before you commit, 
 ---
 
 *How we checked: tour details were read on the operators' official pages on November 1, 2026, and Winter Glacier Exploration's price and season were rechecked on November 7, 2026; GetYourGuide and Viator prices and ratings were read in November 2026. We have not flown these itineraries ourselves. Some booking links on this website earn us a commission, at no extra cost to you.*
-
-## Sources and editorial notes
-
-1. <a href="https://www.alaskahelicoptertours.com/glacier-tours/" target="_blank" rel="nofollow noopener">Alaska Helicopter Tours, Glacier Tours</a>: Knik Glacier Landing (from $479, one hour, about 30 minutes flying, one landing, year-round) and Grand Knik Glacier Experience (from $749, two hours, about 45 minutes flying, three landings, year-round).
-2. <a href="https://www.alaskahelicoptertours.com/winter-glacier-exploration/" target="_blank" rel="nofollow noopener">Alaska Helicopter Tours, Winter Glacier Exploration</a>: from $1,049, two hours, about 25 minutes flying, December 15 to March 14, moderate, a walk of about 0.5 to 2 miles, snowshoes or microspikes, caves only when safe.
-3. <a href="https://www.alaskahelicoptertours.com/winter-helicopter-tours" target="_blank" rel="nofollow noopener">Alaska Helicopter Tours, Winter Helicopter Tours</a>: the winter overview, also listing Winter Glacier Exploration from $1,049.
-4. <a href="https://www.alaskahelicoptertours.com/planning-guide/" target="_blank" rel="nofollow noopener">Alaska Helicopter Tours, Planning Guide</a>: departure point, transport, weight rules, cold-weather clothing and weather cancellations.
-5. <a href="https://outboundheli.com/knik-glacier-explorer/" target="_blank" rel="nofollow noopener">Outbound Heli Adventures, Knik Glacier Explorer</a>: one landing, year-round, from $459, 90 minutes in total with 40 minutes flying, and its winter landing alternatives.
-6. <a href="https://outboundheli.com/chugach-explorer/" target="_blank" rel="nofollow noopener">Outbound Heli Adventures, Chugach Explorer</a>: two landings, year-round, from $574, 110 minutes in total with 50 minutes flying, an optional third stop and a $350 private upgrade.
-7. <a href="https://outboundheli.com/faqs/" target="_blank" rel="nofollow noopener">Outbound Heli Adventures, FAQs</a>: booking, weather, rescheduling and guest requirements.
-8. [Our Grand Knik tour page](/tours/anchorage-grand-knik-glacier-helicopter-tour-with-landings/): the GetYourGuide listing, whose price can differ from the operator's own.

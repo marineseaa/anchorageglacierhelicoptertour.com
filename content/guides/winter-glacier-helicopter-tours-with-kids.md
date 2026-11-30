@@ -38,8 +38,6 @@ This guide is for families travelling between November 2026 and February 2027. I
 
 With a toddler or a nervous first-time flyer, start with a short Knik landing. School-age children who enjoy being outdoors may be ready for Grand Knik or a winter cave visit, and active teens can look at guided trekking. Don't book an ice-climbing trip for a younger child without checking that trip's own minimum age and equipment rules.
 
-Official pages to compare: [Alaska Helicopter Tours glacier tours](https://www.alaskahelicoptertours.com/glacier-tours/) · [Outbound Heli Knik Glacier Explorer](https://outboundheli.com/knik-glacier-explorer/) · [Outbound Heli Winter Ice Cave Adventure](https://outboundheli.com/winter-ice-cave-adventure/).
-
 ## Are kids allowed on Anchorage glacier helicopter tours?
 
 Generally, yes. Outbound Heli Adventures' family page says it welcomes kids of all ages on its scenic and glacier-landing flights, and the trip is chosen with the parents. Alaska Helicopter Tours lists its year-round Knik Glacier Landing and Grand Knik flights as "all ages."
@@ -209,7 +207,7 @@ For adult layers and the full kit list, see our guide on [what to wear on an Ala
 
 Glaciers are there all winter. The planning problem is finding a date when safe flying weather and enough daylight line up with your trip.
 
-Wind, fog, low cloud, snow and icing can delay or cancel flights, and each operator makes its own call. Alaska Helicopter Tours says that when it cancels for weather or safety, it reschedules you and refunds the full price if rescheduling is not possible. Outbound's trip pages also describe rescheduling or refunds when it cancels for weather. If you cancel yourself, different rules can apply.
+Wind, fog, low cloud, snow and icing can delay or cancel flights, and each operator makes its own call. Alaska Helicopter Tours says that when it cancels for weather or safety, it [reschedules you and refunds the full price](https://www.alaskahelicoptertours.com/planning-guide/) if rescheduling is not possible. Outbound's trip pages also describe rescheduling or refunds when it cancels for weather. If you cancel yourself, different rules can apply.
 
 Leave a spare day in the plan, because moving four or five people to another day is harder than moving one.
 
@@ -263,13 +261,13 @@ The company's Knik flights leave from Alaska Glacier Lodge, 29979 East Knik Rive
 
 ### Outbound Heli Adventures
 
-Outbound's base is at 3901 S Lindsey Circle #F, Palmer, AK 99645, and it offers an optional round-trip shuttle from Anchorage. Its FAQ lists $90 per person for the round trip; confirm the current fare, whether every family member pays it and whether your hotel is covered.
+Outbound's base is at 3901 S Lindsey Circle #F, Palmer, AK 99645, and it offers an optional round-trip shuttle from Anchorage. [Its FAQ](https://outboundheli.com/faqs/) lists $90 per person for the round trip; confirm the current fare, whether every family member pays it and whether your hotel is covered.
 
 Outbound's shuttle has no child car seats. If your child needs one, bring it. An adult seat belt is no substitute for a proper child restraint in a road vehicle.
 
 ### Girdwood as a family alternative
 
-Girdwood can be handy if you are staying near Alyeska, but check the age rule for the exact tour. The AlaskaTours winter flightseeing trip with a glacier landing lists a minimum age of three, requires children to sit in their own seat and charges $605 per person, with round-trip transfers within Girdwood. It caps passenger weight at 290 lb and adds a surcharge above 250 lb. Its published 2027 dates run from January 2 to May 14 and from September 1 to December 30, so check whether a December 2026 date is on sale before you plan around it.
+Girdwood can be handy if you are staying near Alyeska, but check the age rule for the exact tour. The [AlaskaTours winter flightseeing trip with a glacier landing](https://alaskatours.com/day-tours/helicopter-flightseeing-glacier-landing/) lists a minimum age of three, requires children to sit in their own seat and charges $605 per person, with round-trip transfers within Girdwood. It caps passenger weight at 290 lb and adds a surcharge above 250 lb. Its published 2027 dates run from January 2 to May 14 and from September 1 to December 30, so check whether a December 2026 date is on sale before you plan around it.
 
 If you are travelling without a rental car, choose the helicopter operator first and then arrange transport. Our [winter shuttle and pickup guide](/guides/anchorage-glacier-helicopter-tours-with-transportation-winter-shuttle-pickup-guide/) covers the options. If your family would rather walk to a glacier by road, our [Knik Glacier vs Matanuska Glacier in winter comparison](/guides/knik-glacier-vs-matanuska-glacier-in-winter/) covers the guided Matanuska walk, such as the {{< gyg-link tour="544593" >}}From Anchorage: Matanuska Glacier Winter Tour with Lunch{{< /gyg-link >}} (5.0/5 from more than 15 reviews, a smaller sample than the Knik flights).
 
@@ -423,20 +421,5 @@ Next steps: [compare winter glacier helicopter tours from Anchorage](/guides/win
 - [Winter helicopter tour prices near Anchorage](/guides/winter-helicopter-tour-prices-near-anchorage/)
 - [Anchorage winter shuttle and pickup guide](/guides/anchorage-glacier-helicopter-tours-with-transportation-winter-shuttle-pickup-guide/)
 - [Do glacier helicopter tours fly in snow?](/guides/do-glacier-helicopter-tours-fly-in-snow-winter-weather-delays-cancellations/)
-
-## Sources
-
-Checked against the operators' pages and official guidance on November 23, 2026. Prices are starting rates and can change; nothing here confirms space on a particular date.
-
-1. [Alaska Helicopter Tours: Glacier Tours](https://www.alaskahelicoptertours.com/glacier-tours/): year-round Knik Glacier Landing and Grand Knik, lengths, flight times, starting prices, the all-ages label, group splitting and the weather-cancellation policy.
-2. [Alaska Helicopter Tours: Winter Glacier Exploration](https://www.alaskahelicoptertours.com/winter-glacier-exploration/): $1,049 starting price, December 15 to March 14 season, moderate rating, 0.5 to 2 miles of walking, supplied gear and possible caves and skating.
-3. [Alaska Helicopter Tours: Planning Guide](https://www.alaskahelicoptertours.com/planning-guide/): winter daylight, aircraft seating and weather cancellations.
-4. [Outbound Heli Adventures: Helicopter Adventures With Kids](https://outboundheli.com/helicopter-adventures-with-kids/): the under-8 recommendation, trekking 10+ and ice climbing 16+, lap infants under two, seats and headsets from two, no car seats in the helicopters or on the shuttle.
-5. [Outbound Heli Adventures: Knik Glacier Explorer](https://outboundheli.com/knik-glacier-explorer/): $459, 1 hour 30 minutes with a 40-minute flight, year-round, winter landing alternatives and per-seat and per-aircraft weight limits.
-6. [Outbound Heli Adventures: Winter Ice Cave Adventure](https://outboundheli.com/winter-ice-cave-adventure/): $599, two hours, December to March, easy and for all ages, $350 private upgrade and $350 extra-aircraft fee.
-7. [Outbound Heli Adventures: Glacier Trekking](https://outboundheli.com/glacier-trekking/): the guided trekking options.
-8. [Outbound Heli Adventures: FAQ](https://outboundheli.com/faqs/): the Palmer base, the $90 Anchorage shuttle and winter daylight.
-9. [AlaskaTours: Winter Helicopter Flightseeing with Glacier Landing](https://alaskatours.com/day-tours/helicopter-flightseeing-glacier-landing/): Girdwood departure, minimum age three, own seat, $605 per person, weight limits and 2027 dates.
-10. [Federal Aviation Administration: Kids' Corner](https://www.faa.gov/travelers/kids-corner): child restraint advice for aircraft; helicopter fit must be confirmed with the operator.
 
 *Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

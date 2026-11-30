@@ -37,7 +37,7 @@ Knik Glacier flights sold to Anchorage visitors leave from Palmer or the Knik Ri
 | Half-day ice climbing | Outbound Heli Adventures: <a href="https://outboundheli.com/ice-climbing/" target="_blank" rel="nofollow noopener">Knik Glacier Ice Climbing</a> | $1,099 | 3.5 hrs | Half-day runs year-round; ages 16 and up; climbing gear included | <a href="https://outboundheli.com/ice-climbing/" target="_blank" rel="nofollow noopener">Outbound's own site</a> |
 | Private winter ice climbing | Alaska Helicopter Tours: Winter Ice Climbing | $1,299 | 4 hrs; about 25 min flight | December 15 to March 31, on request; ages 13 and up | {{< gyg-link tour="412355" >}}Knik Glacier Helicopter and Ice Climbing Tour{{< /gyg-link >}}, $1,416 on GetYourGuide, no reviews yet |
 
-Prices come from the operators' own pages, except the $724 two-cave trip, which only Alaska.org lists. Third-party listings sometimes show a different rate: some have shown another {{< gyg-link tour="412333" >}}Grand Knik{{< /gyg-link >}} price than the $749 on the operator's glacier-tour page, and older directories list <a href="https://www.alaskahelicoptertours.com/winter-glacier-exploration/" target="_blank" rel="nofollow noopener">Winter Glacier Exploration</a> below $1,049. Some directories also still show $1,349 for Alaska Helicopter Tours' ice climbing; the operator's page says $1,299. Budget from the live checkout for your date and ignore the cheapest cached price.
+Prices come from the operators' own pages, except the $724 two-cave trip, which only Alaska.org lists. Third-party listings sometimes show a different rate: some have shown another {{< gyg-link tour="412333" >}}Grand Knik{{< /gyg-link >}} price than the $749 on <a href="https://www.alaskahelicoptertours.com/glacier-tours/" target="_blank" rel="nofollow noopener">the operator's glacier-tour page</a>, and older directories list <a href="https://www.alaskahelicoptertours.com/winter-glacier-exploration/" target="_blank" rel="nofollow noopener">Winter Glacier Exploration</a> below $1,049. Some directories also still show $1,349 for Alaska Helicopter Tours' ice climbing; the operator's page says $1,299. Budget from the live checkout for your date and ignore the cheapest cached price.
 
 ## What is the cheapest glacier helicopter tour from Anchorage in winter?
 
@@ -77,7 +77,7 @@ They are if you want several viewpoints for photos. The number of landings doesn
 
 Outbound's {{< viator-link code="329560P6" >}}Chugach Explorer{{< /viator-link >}} flies about 50 minutes, with two landings in a trip of about one hour 50 minutes and an optional third landing. It runs year-round. Stops can be high ridges, ice formations beside the glacier, frozen lake shores or other spots the pilot chooses.
 
-At the starting prices it costs $115 more per person than Outbound's one-landing {{< gyg-link tour="492083" >}}Knik Glacier Explorer{{< /gyg-link >}} ($574 against $459). The extra buys a second stop and more time in the air. It doesn't buy a longer guided walk on the ice.
+At the starting prices it costs $115 more per person than Outbound's one-landing {{< gyg-link tour="492083" >}}Knik Glacier Explorer{{< /gyg-link >}} (<a href="https://outboundheli.com/chugach-explorer/" target="_blank" rel="nofollow noopener">$574</a> against $459). The extra buys a second stop and more time in the air. It doesn't buy a longer guided walk on the ice.
 
 ### Alaska Helicopter Tours Grand Knik, from $749
 
@@ -91,7 +91,7 @@ Our comparison of the [single landing, Grand Knik and guided winter tour](/guide
 
 ## How much does a winter ice cave helicopter tour cost?
 
-Outbound's <a href="https://outboundheli.com/winter-ice-cave-adventure/" target="_blank" rel="nofollow noopener">Winter Ice Cave Adventure</a> starts at $599 on its own site, for a two-hour trip from December to March. Outbound offers an extension to a second cave; Alaska.org lists that version at $724 per person for about two and a half hours.
+Outbound's <a href="https://outboundheli.com/winter-ice-cave-adventure/" target="_blank" rel="nofollow noopener">Winter Ice Cave Adventure</a> starts at $599 on its own site, for a two-hour trip from December to March. Outbound offers an extension to a second cave; <a href="https://www.alaska.org/detail/outbound-heli-adventures-winter-tours" target="_blank" rel="nofollow noopener">Alaska.org lists that version</a> at $724 per person for about two and a half hours.
 
 The helicopter takes you into the winter landscape, and a guide walks you to an ice cave that is safe to visit that day. Keep two limits in mind:
 
@@ -200,9 +200,9 @@ Here the extra money goes on a guided climb with instruction and equipment inste
 
 **2. Taxes and booking fees.** Some sellers quote a base fare plus taxes or processing charges, others a bundled price. Compare checkout totals for the same date and number of guests, and don't apply one reseller's percentage to every booking.
 
-**3. Minimum number of guests.** Outbound requires two guests on every tour, and Alaska.org's listing shows a two-guest minimum for Alaska Helicopter Tours too. Solo travelers should ask the operator about joining another booking before assuming one ticket will fly.
+**3. Minimum number of guests.** Outbound requires two guests on every tour, and <a href="https://www.alaska.org/detail/alaska-helicopter-tours" target="_blank" rel="nofollow noopener">Alaska.org's listing shows a two-guest minimum</a> for Alaska Helicopter Tours too. Solo travelers should ask the operator about joining another booking before assuming one ticket will fly.
 
-**4. Weight limits and surcharges.** Weight-and-balance limits are a safety rule, and operators need accurate passenger weights. Outbound's R44 allows 300 lb per seat and 650 lb combined, its R66 300 lb per seat and 900 lb combined, and a party over the limit pays an extra $350 for a second aircraft. Alaska.org's listing for Alaska Helicopter Tours mentions a $150 comfort surcharge for passengers over 250 lb. Check the current rules directly.
+**4. Weight limits and surcharges.** Weight-and-balance limits are a safety rule, and operators need accurate passenger weights. <a href="https://outboundheli.com/knik-glacier-explorer/" target="_blank" rel="nofollow noopener">Outbound's R44 allows 300 lb per seat</a> and 650 lb combined, its R66 300 lb per seat and 900 lb combined, and a party over the limit pays an extra $350 for a second aircraft. Alaska.org's listing for Alaska Helicopter Tours mentions a $150 comfort surcharge for passengers over 250 lb. Check the current rules directly.
 
 **5. Private upgrades.** Outbound lists a $350 private upgrade on the {{< gyg-link tour="492083" >}}Knik Glacier Explorer{{< /gyg-link >}} and $400 on ice climbing. An upgrade may be charged once per booking instead of per person; confirm this for your tour. Alaska Helicopter Tours' winter climbing is already private.
 
@@ -320,20 +320,5 @@ Choose the experience before you chase a discount:
 - Ice climbing for an adventure with instruction and equipment.
 
 Then confirm what runs on your date, where it leaves from, the final total and the cancellation terms, because those tell you more about value than a starting price in a search result.
-
-## Sources and price checks
-
-This is a planning guide based on research. It is not a first-person tour review. Operator prices were checked in November 2026 and GetYourGuide and Viator prices and ratings on November 11, 2026. They are published starting prices and are not reserved seats or quotes for your date.
-
-- [Alaska Helicopter Tours: Glacier Tours](https://www.alaskahelicoptertours.com/glacier-tours/): prices, lengths and year-round season of the one-landing and three-landing Knik flights.
-- [Alaska Helicopter Tours: Winter Glacier Exploration](https://www.alaskahelicoptertours.com/winter-glacier-exploration/): $1,049 starting price and the December 15 to March 14 season.
-- [Alaska Helicopter Tours: Glacier Ice Climbing](https://www.alaskahelicoptertours.com/glacier-ice-climbing/): $1,299 private winter climbing, December 15 to March 31, ages 13 and up.
-- [Outbound Heli Adventures: Knik Glacier Explorer](https://outboundheli.com/knik-glacier-explorer/): $459, year-round, flight time, Anchorage shuttle, two-guest minimum, weight limits, $350 private upgrade and $350 extra-aircraft fee.
-- [Outbound Heli Adventures: Chugach Explorer](https://outboundheli.com/chugach-explorer/): $574, two landings with an optional third, flight time and season.
-- [Outbound Heli Adventures: Winter Ice Cave Adventure](https://outboundheli.com/winter-ice-cave-adventure/): $599, two hours, December to March.
-- [Outbound Heli Adventures: Ice Climbing](https://outboundheli.com/ice-climbing/): $1,099, half-day year-round, ages 16 and up, $400 private upgrade and included gear.
-- [Alaska.org: Outbound Heli Adventures winter tours](https://www.alaska.org/detail/outbound-heli-adventures-winter-tours): the $724 two-cave price.
-- [Alaska.org: Alaska Helicopter Tours](https://www.alaska.org/detail/alaska-helicopter-tours): guest minimum and the comfort surcharge.
-- [Air Tours Alaska: winter flights 2026–27](https://www.airtoursalaska.com/helicopter-tours-1/): winter schedule context.
 
 *Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

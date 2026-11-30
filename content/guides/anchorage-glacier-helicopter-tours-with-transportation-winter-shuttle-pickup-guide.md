@@ -31,8 +31,6 @@ Operator prices and transport terms were checked on November 15, 2026. Prices ar
 | Outbound Heli Adventures | 3901 S Lindsey Circle, Unit F, Palmer | Pickup and drop-off across greater Anchorage | $90 | The daily shuttle runs May 15–September 15; ask in writing about winter transfers | {{< gyg-link tour="492083" >}}From Palmer: Knik Glacier Helicopter Tour{{< /gyg-link >}}, from $520, rated 4.9 from 35+ reviews |
 | Alpine Air Alaska | 599 Mt. Hood Drive, Girdwood | Any Anchorage hotel or B&B, and the airport | $75 | A pickup time that fits your Girdwood flight | {{< gyg-link tour="1078337" >}}Anchorage: 90-min Flight with 2 Landings{{< /gyg-link >}}, from $844, rated 4.8 from only 4 reviews |
 
-Primary sources: [Alaska Helicopter Tours planning guide](https://www.alaskahelicoptertours.com/planning-guide/), [Outbound Heli FAQs](https://outboundheli.com/faqs/), [Outbound's shuttle announcement](https://outboundheli.com/outbound-heli-adventures-shuttle/), [Outbound's trip-planning guide](https://outboundheli.com/plan-your-trip-palmer-alaska-local-tips/) and [Alpine Air FAQs](https://alpineairalaska.com/faq/).
-
 These are published transport prices, not all-in tour packages. None of the GetYourGuide listings above includes the transfer. A reseller may quote a combined package or include a transfer on some dates, so compare the final checkout price and the actual pickup service, not the word *transportation* in a listing title.
 
 ## Why most Anchorage glacier helicopter flights don't take off in downtown Anchorage
@@ -110,7 +108,7 @@ Outbound Heli flies around Knik Glacier all year, including its Knik Glacier Exp
 
 Here is the seasonal fine print:
 
-Outbound's shuttle announcement says its van runs daily from 7 a.m. to 9 p.m. between May 15 and September 15. Its other pages advertise the transfer without those dates, and [Alaska.org's winter-tours listing](https://www.alaska.org/detail/outbound-heli-adventures-winter-tours) says an Anchorage shuttle can be arranged on request.
+Outbound's [shuttle announcement](https://outboundheli.com/outbound-heli-adventures-shuttle/) says its van runs daily from 7 a.m. to 9 p.m. between May 15 and September 15. Its other pages advertise the transfer without those dates, and [Alaska.org's winter-tours listing](https://www.alaska.org/detail/outbound-heli-adventures-winter-tours) says an Anchorage shuttle can be arranged on request.
 
 So don't count on daily scheduled pickups in December or January. Contact Outbound directly and ask about a transfer on your winter date and what it costs.
 
@@ -142,7 +140,7 @@ Alpine Air flies sightseeing and glacier landing tours all year except Christmas
 - A [90-minute Glacier Discovery Tour](https://alpineairalaska.com/girdwood/flightseeing/glacier-discovery-tour/) with two planned stops, on GetYourGuide as the {{< gyg-link tour="1078337" >}}90-minute flight with two landings{{< /gyg-link >}} (from $844, rated 4.8 from only 4 reviews, too few to judge it by).
 - A [Prince William Sound Tour](https://alpineairalaska.com/girdwood/flightseeing/prince-william-sound-tour/), sold on Viator as the {{< viator-link code="85337P5" >}}Prince William Sound tour{{< /viator-link >}}, offered year-round, though the route and landing depend on the weather.
 
-Alpine Air's FAQ lists an Anchorage-to-Girdwood shuttle for $75 per person round trip, with pickup from any Anchorage hotel or B&B or the airport. That is the published service, and it does not confirm a winter seat.
+[Alpine Air's FAQ](https://alpineairalaska.com/faq/) lists an Anchorage-to-Girdwood shuttle for $75 per person round trip, with pickup from any Anchorage hotel or B&B or the airport. That is the published service, and it does not confirm a winter seat.
 
 **What to confirm:** that the shuttle runs for your winter flight, exactly where the driver meets you, that the $75 price still stands, and what happens if road or flying weather disrupts the day. Call 907-783-2360 or use the [Alpine Air contact page](https://alpineairalaska.com/contact/).
 
@@ -308,7 +306,7 @@ Plan transport around the winter departure on offer, not a summer schedule copie
 
 The Glenn Highway is the main road between Anchorage and the Mat-Su area, and the Seward Highway is the road to Girdwood. Both can have snow, ice, poor visibility and traffic holdups. The Alaska Department of Transportation posts road conditions and cameras on [Alaska 511](https://511.alaska.gov/).
 
-The state's own definitions say a road rated *good* in winter can still have patches of ice or packed snow. Check the route shortly before you leave instead of treating an average drive time as a promise.
+The state's own [definitions](https://511.alaska.gov/about/definitions) say a road rated *good* in winter can still have patches of ice or packed snow. Check the route shortly before you leave instead of treating an average drive time as a promise.
 
 ### Helicopter weather is a separate issue
 
@@ -520,20 +518,5 @@ Without a car in winter, start with the trip you want, Knik Glacier from Palmer 
 Before you pay, confirm the pickup point, pickup time, that the transfer runs on your date, the ride back, the final price and the weather cancellation terms. Then a one-hour helicopter tour becomes a winter day out you can plan.
 
 **Ready to compare the flights themselves?** Start with our [winter glacier helicopter tour options](/guides/winter-glacier-helicopter-tours-from-anchorage/) and [winter pricing guide](/guides/winter-helicopter-tour-prices-near-anchorage/), then check the operators' booking pages for the flight and the transfer on your date.
-
-## Sources and transport checks
-
-Operator pages were checked on November 15, 2026. They support the base addresses, shuttle prices, pickup rules, seasons and road advice above.
-
-1. [Alaska Helicopter Tours: Planning Guide and FAQ](https://www.alaskahelicoptertours.com/planning-guide/): Palmer address, select Anchorage pickup stops, $89 (tours of 2 hours or less) and $178 (longer tours) shuttle fares, 12 hours' notice for winter Palmer bookings, 9% tax and fee, winter daylight departures and weather policy.
-2. [Alaska Helicopter Tours: Glacier Tours](https://www.alaskahelicoptertours.com/glacier-tours/): year-round Knik Glacier Landing from $479 and Grand Knik, departure base.
-3. [Outbound Heli Adventures: FAQs](https://outboundheli.com/faqs/): Palmer address, Anchorage pickup, $90 round-trip fare and winter daylight limits.
-4. [Outbound Heli Adventures: Shuttle announcement](https://outboundheli.com/outbound-heli-adventures-shuttle/): daily 7 a.m. to 9 p.m. service from May 15 to September 15, $90, pickup at hotels, Airbnbs and the airport during that season.
-5. [Outbound Heli Adventures: Plan Your Trip](https://outboundheli.com/plan-your-trip-palmer-alaska-local-tips/): $90 shuttle, pickup across greater Anchorage, booking ahead and 30-minute check-in for guests who drive.
-6. [Alaska.org: Outbound Heli Adventures Winter Tours](https://www.alaska.org/detail/outbound-heli-adventures-winter-tours): winter tours and an Anchorage shuttle on request.
-7. [Alpine Air Alaska: FAQ](https://alpineairalaska.com/faq/): $75 round-trip shuttle from any Anchorage hotel, B&B or the airport; flights year-round except Christmas and Thanksgiving.
-8. [Alpine Air Alaska: Girdwood Glacier Landing](https://alpineairalaska.com/girdwood/flightseeing/glacier-landing-tour/) and [Glacier Discovery](https://alpineairalaska.com/girdwood/flightseeing/glacier-discovery-tour/): year-round Girdwood landing flights.
-9. [Alpine Air Alaska: Contact](https://alpineairalaska.com/contact/): Girdwood hangar and phone number.
-10. [Alaska 511: Winter Road Condition Definitions](https://511.alaska.gov/about/definitions) and [Alaska 511](https://511.alaska.gov/): Alaska DOT winter road terms and live conditions.
 
 *Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators, and transfer fees are charged separately from tour prices.*

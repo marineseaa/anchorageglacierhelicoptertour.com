@@ -33,18 +33,18 @@ Sunrise and sunset move quickly at this latitude, especially in the weeks either
 
 | Date | Sunrise | Sunset | Daylight | What it means for your flight |
 |---|---|---|---|---|
-| **November 1, 2026** | 8:28 a.m. | 4:57 p.m. | 8 hr 29 min | A comfortable daytime window, though late-afternoon flights still need confirming. |
+| **[November 1, 2026](https://www.timeanddate.com/sun/usa/anchorage?month=11&year=2026)** | 8:28 a.m. | 4:57 p.m. | 8 hr 29 min | A comfortable daytime window, though late-afternoon flights still need confirming. |
 | **November 15, 2026** | 9:06 a.m. | 4:21 p.m. | 7 hr 15 min | Midday starts suit longer tours better from here on. |
-| **December 1, 2026** | 9:45 a.m. | 3:51 p.m. | 6 hr 06 min | Book the flight first, then fit other daytime plans around it. |
+| **[December 1, 2026](https://www.timeanddate.com/sun/usa/anchorage?month=12&year=2026)** | 9:45 a.m. | 3:51 p.m. | 6 hr 06 min | Book the flight first, then fit other daytime plans around it. |
 | **December 21, 2026** | 10:13 a.m. | 3:41 p.m. | 5 hr 28 min | The shortest day of the year; a long delay can use up the rest of the flying window. |
-| **January 15, 2027** | 9:56 a.m. | 4:22 p.m. | 6 hr 25 min | The afternoon is getting longer, but the day is still short. |
-| **February 1, 2027** | 9:19 a.m. | 5:07 p.m. | 7 hr 47 min | More room for multi-landing flights. |
+| **[January 15, 2027](https://www.timeanddate.com/sun/usa/anchorage?month=1&year=2027)** | 9:56 a.m. | 4:22 p.m. | 6 hr 25 min | The afternoon is getting longer, but the day is still short. |
+| **[February 1, 2027](https://www.timeanddate.com/sun/usa/anchorage?month=2&year=2027)** | 9:19 a.m. | 5:07 p.m. | 7 hr 47 min | More room for multi-landing flights. |
 | **February 15, 2027** | 8:41 a.m. | 5:46 p.m. | 9 hr 05 min | Plenty of room to schedule scenic flights and guided glacier trips. |
 | **February 28, 2027** | 8:03 a.m. | 6:22 p.m. | 10 hr 19 min | Nearly twice the daylight of the solstice. |
 
 *Times are for Anchorage in Alaska Standard Time (AKST, UTC−9), from timeanddate.com. Sunrise calculators differ by a minute or two with coordinates and rounding, and mountain ridges, the departure base and the glacier itself change when direct sun reaches a particular spot. They are not helicopter departure times.*
 
-**Daylight sources:** [Time and Date: Anchorage, November 2026](https://www.timeanddate.com/sun/usa/anchorage?month=11&year=2026), [December 2026](https://www.timeanddate.com/sun/usa/anchorage?month=12&year=2026), [January 2027](https://www.timeanddate.com/sun/usa/anchorage?month=1&year=2027) and [February 2027](https://www.timeanddate.com/sun/usa/anchorage?month=2&year=2027). For a day-by-day view, see [Alaska.org's Anchorage daylight calculator](https://www.alaska.org/weather/daylight-hours/anchorage/december).
+For a day-by-day view, see [Alaska.org's Anchorage daylight calculator](https://www.alaska.org/weather/daylight-hours/anchorage/december).
 
 ### Does Anchorage have polar night?
 
@@ -56,14 +56,12 @@ Those hours are not all bright sunshine. The winter sun stays low, mountains can
 
 Don't plan a glacier sightseeing tour around an after-dark departure. The two Palmer operators both fly winter tours in daylight only:
 
-- **Alaska Helicopter Tours** flies during the limited winter daylight hours, and its early-morning and late-afternoon departures are not offered in that season.
+- **Alaska Helicopter Tours** flies during [the limited winter daylight hours](https://www.alaskahelicoptertours.com/planning-guide/), and its early-morning and late-afternoon departures are not offered in that season.
 - **Outbound Heli Adventures** says that in winter it is allowed to fly only during daylight hours, even though its general business hours run later.
 
 These are the operators' own rules for their sightseeing tours; helicopter flying after dark is not illegal in general. Other aircraft and operators can hold different approvals and equipment. For a standard Knik Glacier sightseeing or landing trip, these two operators do not run their regular winter glacier tours at night.
 
 If a booking site shows the same list of departures for every month (8 a.m., 3 p.m., 5:30 p.m. and so on), check the times for your winter date before you count on one. Some third-party pages show general or summer schedules, and a listed time does not mean a December departure.
-
-**Operator pages:** [Alaska Helicopter Tours: Planning Guide](https://www.alaskahelicoptertours.com/planning-guide/) and [Outbound Heli: FAQs](https://outboundheli.com/faqs/).
 
 ### What about twilight: does it count as daylight?
 
@@ -112,7 +110,7 @@ A tour's length is not its time in the air. A "two-hour" tour can include severa
 
 | Tour type | Usual total length | Daylight planning | On GetYourGuide |
 |---|---|---|---|
-| **Single Knik Glacier landing** | About **1 hour** with Alaska Helicopter Tours | The easiest to fit into December's short window. | {{< gyg-link tour="147264" >}}Knik Glacier Landing{{< /gyg-link >}}, from $522, rated 5.0 from 90+ reviews |
+| **Single Knik Glacier landing** | About **1 hour** with [Alaska Helicopter Tours](https://www.alaskahelicoptertours.com/glacier-tours/) | The easiest to fit into December's short window. | {{< gyg-link tour="147264" >}}Knik Glacier Landing{{< /gyg-link >}}, from $522, rated 5.0 from 90+ reviews |
 | **Outbound Knik Glacier Explorer** | About **1.5 hours** | Short enough for many winter visitors; landing spots and time on the ice depend on conditions. | {{< gyg-link tour="492083" >}}Knik Glacier Explorer{{< /gyg-link >}}, from $520, rated 4.9 from 35+ reviews |
 | **Grand Knik multi-landing flight** | About **2 hours** | More stops, so it needs a longer stretch of usable daylight. | {{< gyg-link tour="412333" >}}Grand Knik{{< /gyg-link >}}, from $762, rated 5.0 from 25+ reviews |
 | **Winter glacier walk or ice-cave trip** | About **2 hours** | Part of the time is on foot with a guide; ask how winter light affects it. | Not on GetYourGuide; book with the operator ([Outbound ice caves](https://outboundheli.com/winter-ice-cave-adventure/), December to March; [AHT Winter Glacier Exploration](https://www.alaskahelicoptertours.com/winter-glacier-exploration/), from December 15) |
@@ -195,7 +193,7 @@ The drive from Anchorage takes about 45 minutes by the operators' figures; allow
 
 Outbound asks flightseeing and glacier-landing guests to arrive **30 minutes before departure**, and guided-adventure guests (ice climbing, for example) **45 minutes before**. Other companies set their own times. If you book transport, check whether the pickup time already includes that check-in time.
 
-**Useful pages:** [Alaska Helicopter Tours: Planning Guide](https://www.alaskahelicoptertours.com/planning-guide/) · [Outbound Heli: FAQs](https://outboundheli.com/faqs/) · [our winter shuttle and pickup guide](/guides/anchorage-glacier-helicopter-tours-with-transportation-winter-shuttle-pickup-guide/).
+For pickup points and fares, see [our winter shuttle and pickup guide](/guides/anchorage-glacier-helicopter-tours-with-transportation-winter-shuttle-pickup-guide/).
 
 ### Can you fit a glacier tour into a short layover?
 
@@ -288,8 +286,6 @@ Use this list to avoid surprises, especially for travel in December and early Ja
 9. **Are particular landings guaranteed?** Snow cover and landing conditions can change the route.
 10. **Do I need a particular light angle for photos?** Discuss it in advance for proposals, elopements and private flights.
 
-**Operator tour pages:** [Alaska Helicopter Tours: Glacier Tours](https://www.alaskahelicoptertours.com/glacier-tours/) · [Outbound Heli Adventures](https://outboundheli.com/) · [Outbound FAQ](https://outboundheli.com/faqs/).
-
 ## Frequently asked questions
 
 ### How much daylight does Anchorage have in December?
@@ -354,17 +350,5 @@ Before you book, compare the tour's real length and its live dates, then ask abo
 - [Knik Glacier helicopter tours in winter: can you still land on the ice?](/guides/knik-glacier-helicopter-tours-in-winter/)
 - [Winter helicopter tour prices near Anchorage](/guides/winter-helicopter-tour-prices-near-anchorage/)
 - [Do glacier helicopter tours fly in snow? Winter weather and cancellations](/guides/do-glacier-helicopter-tours-fly-in-snow-winter-weather-delays-cancellations/)
-
-## Sources
-
-This is a planning guide based on research, not a first-person tour review. Sunrise and sunset times were checked on timeanddate.com and operator pages in November 2026; GetYourGuide prices and ratings were checked in November 2026. Sunrise times are not flight times, so check your operator's calendar for your date.
-
-1. [Time and Date: Anchorage sunrise and sunset, November 2026](https://www.timeanddate.com/sun/usa/anchorage?month=11&year=2026): November's shortening days.
-2. [Time and Date: Anchorage sunrise and sunset, December 2026](https://www.timeanddate.com/sun/usa/anchorage?month=12&year=2026): solstice daylight and December dates.
-3. [Time and Date: Anchorage, January 2027](https://www.timeanddate.com/sun/usa/anchorage?month=1&year=2027) and [February 2027](https://www.timeanddate.com/sun/usa/anchorage?month=2&year=2027): January and February sunrise and sunset.
-4. [Alaska Helicopter Tours: Planning Guide](https://www.alaskahelicoptertours.com/planning-guide/): daylight-only winter flying, weather delays and rescheduling, transport and clothing.
-5. [Outbound Heli Adventures: Frequently Asked Questions](https://outboundheli.com/faqs/): daylight-only winter flying, winter-only sunset flights, the departure base, check-in times, winter clothing and cancellations.
-6. [Alaska Helicopter Tours: Winter Tours](https://www.alaskahelicoptertours.com/winter/): winter tours and what to expect in the season.
-7. [Alaska.org: Anchorage Daylight Hours](https://www.alaska.org/weather/daylight-hours/anchorage/december): month-by-month daylight reference.
 
 *Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

@@ -57,7 +57,7 @@ After takeoff, the city gives way to mountains, wide river valleys and the Knik 
 
 **Outbound Heli Adventures: {{< gyg-link tour="492083" >}}Knik Glacier Explorer{{< /gyg-link >}}**
 
-- Advertised starting price: $459 on the operator's site, $520 on GetYourGuide.
+- Advertised starting price: $459 on [the operator's site](https://outboundheli.com/knik-glacier-explorer/), $520 on GetYourGuide.
 - Length: 1 hour 30 minutes, with about 40 minutes in the air and one glacier-area landing.
 - Departure: Palmer.
 - Season: year-round.
@@ -86,15 +86,15 @@ Alaska Helicopter Tours' {{< gyg-link tour="412333" >}}Grand Knik{{< /gyg-link >
 - About 45 minutes of flying.
 - Three remote landings in glacier and alpine terrain.
 - A year-round season.
-- A starting price of $749 per person on the operator's site, $762 on GetYourGuide, where it is rated 5.0 from over 25 reviews.
+- A starting price of $749 per person on [the operator's site](https://www.alaskahelicoptertours.com/glacier-tours/), $762 on GetYourGuide, where it is rated 5.0 from over 25 reviews.
 
-Outbound Heli's {{< viator-link code="329560P6" >}}Chugach Explorer{{< /viator-link >}} is the other option. It starts at $574 on Outbound's own site, with about 50 minutes in the air, two landings and an optional third, and it runs year-round. Viator sells it from $649, rated 5.0 from fewer than ten reviews, so the review sample is still small.
+Outbound Heli's {{< viator-link code="329560P6" >}}Chugach Explorer{{< /viator-link >}} is the other option. It starts at $574 on [Outbound's own site](https://outboundheli.com/chugach-explorer/), with about 50 minutes in the air, two landings and an optional third, and it runs year-round. Viator sells it from $649, rated 5.0 from fewer than ten reviews, so the review sample is still small.
 
 ### Does three landings mean three stops on glacier ice?
 
 No. A remote landing can be on a ridge, near an ice wall or beside a glacial lake. That variety is the reason to buy the tour, but don't expect each stop to be a long walk on the ice.
 
-If time walking on a glacier is your priority, ask about a guided winter glacier walk by helicopter instead. It has fewer stops and more supervised time on the ground. Our [winter tours guide explains Winter Glacier Exploration](/guides/winter-glacier-helicopter-tours-from-anchorage/#5-winter-glacier-exploration-a-guided-walk-on-the-ice), which runs from December 15 to March 14.
+If time walking on a glacier is your priority, ask about a guided winter glacier walk by helicopter instead. It has fewer stops and more supervised time on the ground. Our [winter tours guide explains Winter Glacier Exploration](/guides/winter-glacier-helicopter-tours-from-anchorage/#5-winter-glacier-exploration-a-guided-walk-on-the-ice), which runs [from December 15 to March 14](https://www.alaskahelicoptertours.com/winter-glacier-exploration/).
 
 ## Option 3: a guided Matanuska Glacier hike, the way to walk on ice without flying
 
@@ -113,7 +113,7 @@ Matanuska walks can reach sculpted ice, ridges and blue-ice sections where the g
 
 **907 Tours: {{< gyg-link tour="25493" >}}Matanuska Glacier Full-Day Tour{{< /gyg-link >}}**
 
-- Price: $329 per adult, and $259 for children 14 and younger on 907 Tours' own site. Confirm minimum ages directly.
+- Price: $329 per adult, and $259 for children 14 and younger on [907 Tours' own site](https://www.907toursalaska.com/winter-tours). Confirm minimum ages directly.
 - Length: about 10 hours in total.
 - Departure: around 8 a.m., with Anchorage hotel pickup.
 - On the ice: 907 Tours describes 2.5 to 3 hours exploring the glacier face with a guide. From late November through April the group rides out to the blue ice on sleds pulled by a snow machine.
@@ -123,7 +123,7 @@ Matanuska walks can reach sculpted ice, ridges and blue-ice sections where the g
 
 **Greatland Adventures: {{< gyg-link tour="544593" >}}Matanuska Glacier Winter Tour with Lunch{{< /gyg-link >}}**
 
-- Price: $395 plus taxes and fees on Greatland's own site.
+- Price: $395 plus taxes and fees on [Greatland's own site](https://www.greatlandadventures.com/matanuska-glacier-winter-tour/).
 - Length: about 8 hours.
 - Departure: morning pickup in Anchorage, usually around 7:45 to 8:15 a.m.
 - Includes: round-trip transport, a professional guide, glacier equipment, lunch, snacks and water.
@@ -139,7 +139,7 @@ The two prices differ because the packages include different transport, guiding 
 
 You may be able to drive to the glacier access meeting point on the Glenn Highway when the roads allow and join a guide there. That is different from driving onto the glacier. Confirm the meeting instructions, and whether the private access road is operating, before you set off.
 
-If you haven't driven in an Alaska winter, take a tour with Anchorage pickup. The drive is scenic but long enough for darkness, icy roads, drifting snow and changing weather to matter. Allow more time than a summer map estimate and check [Alaska 511 road conditions](https://511.alaska.gov/) before you leave.
+If you haven't driven in an Alaska winter, take a tour with Anchorage pickup. The drive is scenic but long enough for darkness, [icy roads, drifting snow and changing weather](https://511.alaska.gov/about/wtaInfo) to matter. Allow more time than a summer map estimate and check [Alaska 511 road conditions](https://511.alaska.gov/) before you leave.
 
 ### Is Matanuska easier or harder than a helicopter landing?
 
@@ -171,7 +171,7 @@ Portage Valley, south of Anchorage off the Seward Highway, is good for snowy mou
 
 ### Can you see Portage Glacier from the Begich, Boggs Visitor Center?
 
-Not from the visitor center's main deck. Portage Glacier has retreated out of sight of it. The lake and mountains still look impressive, but if you come for a close view of the glacier itself you may leave disappointed.
+Not from the visitor center's main deck. [Portage Glacier has retreated out of sight](https://www.travelalaska.com/destinations/cities-towns/portage-glacier-area) of it. The lake and mountains still look impressive, but if you come for a close view of the glacier itself you may leave disappointed.
 
 The visitor center opens mainly in summer. Some older brochures mention limited winter opening and other official material lists it as closed, so don't plan a winter trip around it. Phone the Glacier Ranger District or check current Forest Service notices first.
 
@@ -214,7 +214,7 @@ November brings shrinking daylight and a fast-changing snowpack. If you are driv
 
 ### December: the shortest days
 
-December is the month when timing matters most. In mid-December Anchorage gets roughly five and a half hours of daylight. A long drive and a glacier walk can fill most of it, so road tours start early. A midday helicopter slot gives better light for photos than an early or late flight.
+December is the month when timing matters most. In mid-December Anchorage gets roughly [five and a half hours of daylight](https://sunrise-sunset.org/calendar?location=Anchorage%2C+Anchorage%2C+Alaska%2C+USA). A long drive and a glacier walk can fill most of it, so road tours start early. A midday helicopter slot gives better light for photos than an early or late flight.
 
 Some winter exploration and ice cave tours begin in December, on different opening dates. Check the season of the tour you want, not just the operator's general "year-round" label.
 
@@ -407,22 +407,5 @@ Cancellation, rebooking and refund rules vary by operator and booking site, so r
 - [Winter Helicopter Tour Prices near Anchorage](/guides/winter-helicopter-tour-prices-near-anchorage/)
 - [Best Time for an Anchorage Glacier Helicopter Tour](/guides/best-time-for-an-anchorage-glacier-helicopter-tour/)
 - [One Day in Anchorage in Winter with a Glacier Helicopter Tour](/guides/one-day-in-anchorage-in-winter-glacier-helicopter-tour/)
-
-## Sources and editorial notes
-
-This is a planning guide based on research. It is not a first-person tour review. Operator prices, seasons and inclusions were checked in November 2026; GetYourGuide prices and ratings on November 11, 2026. Check again before you book.
-
-- [Alaska Helicopter Tours: Glacier Tours](https://www.alaskahelicoptertours.com/glacier-tours/): prices, lengths, landings and year-round season of the one-landing and three-landing Knik flights.
-- [Alaska Helicopter Tours: Winter Glacier Exploration](https://www.alaskahelicoptertours.com/winter-glacier-exploration/): the December 15 to March 14 guided winter walk.
-- [Outbound Heli Adventures: Knik Glacier Explorer](https://outboundheli.com/knik-glacier-explorer/): price, length, winter landing alternatives, Palmer departure and the Anchorage shuttle.
-- [Outbound Heli Adventures: Chugach Explorer](https://outboundheli.com/chugach-explorer/): two landings with an optional third, flight time and season.
-- [Greatland Adventures: Matanuska Glacier Winter Tour](https://www.greatlandadventures.com/matanuska-glacier-winter-tour/): price, pickup, inclusions, group size, minimum age, winter-and-spring season and gear rental.
-- [907 Tours Alaska: winter tours](https://www.907toursalaska.com/winter-tours): Matanuska hike prices, length, hotel pickup and time on the glacier.
-- [Travel Alaska: Matanuska Glacier](https://www.travelalaska.com/destinations/parks-public-lands/matanuska-glacier): guided glacier access and the recreation site's winter closure.
-- [Alaska State Parks: Matanuska Glacier State Recreation Site](https://dnr.alaska.gov/parks/aspunits/matsu/matsuglsrs.htm): Mile 101 location, Edge Nature Trail and the closure once snow and ice arrive.
-- [Travel Alaska: Portage Glacier area](https://www.travelalaska.com/destinations/cities-towns/portage-glacier-area): what you can and can't see from the visitor center.
-- [U.S. Forest Service: Byron Glacier Trail (PDF)](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fseprd587202.pdf): the winter avalanche warning.
-- [Alaska 511](https://511.alaska.gov/) and [Alaska DOT winter driving advice](https://511.alaska.gov/about/wtaInfo): road reports and winter driving preparation.
-- [Anchorage daylight calendar](https://sunrise-sunset.org/calendar?location=Anchorage%2C+Anchorage%2C+Alaska%2C+USA): daylight from November to February.
 
 *Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

@@ -59,7 +59,6 @@ ogImage: "/images/best-time-for-an-anchorage-glacier-helicopter-tour-hook.webp"
 <li><a href="#which-glacier-tour-suits-your-season">Which glacier tour suits your season</a></li>
 <li><a href="#how-busy-alaska-gets">How busy Alaska gets</a></li>
 <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
-<li><a href="#sources-and-methodology">Sources and methodology</a></li>
 </ol>
 </nav>
 
@@ -94,13 +93,13 @@ Knik Glacier is about an hour's drive northeast of Anchorage, and seven of the t
 
 ### Mid-May to August: all the summer tours run
 
-This is when the glacier shows its summer face. Blue meltwater pools open on the surface from late spring, and Alaska.org, in a post sponsored by Outbound Heli Adventures, puts them at mid-May through September. Glacier dogsledding runs from May 1 to August 31 at Alaska Helicopter Tours' camp at 3,200 feet, and from May 15 to August 30 with Alpine Air in Girdwood. Paddleboarding on a meltwater pool and summer ice climbing both run from May 15 to September 15.
+This is when the glacier shows its summer face. Blue meltwater pools open on the surface from late spring, and Alaska.org, in a post sponsored by Outbound Heli Adventures, [puts them at mid-May through September](https://www.alaska.org/blog/into-the-blue-the-magic-of-alaskas-glacier-pools). [Glacier dogsledding runs from May 1 to August 31](https://www.alaskahelicoptertours.com/glacier-dogsledding/) at Alaska Helicopter Tours' camp at 3,200 feet, and [from May 15 to August 30 with Alpine Air](https://alpineairalaska.com/girdwood/dog-sledding-tours/) in Girdwood. [Paddleboarding on a meltwater pool](https://www.alaskahelicoptertours.com/glacier-paddleboarding/) and summer ice climbing both run from May 15 to September 15.
 
 Around Palmer, average highs reach 59°F in May, 66°F in June and 68°F in July, warm enough for a fleece and a windproof layer on the ice, which is colder than the valley. May and June are the drier months, with 0.62 and 1.00 inches of rain on average. Rain is more frequent from July, and August averages 2.32 inches over about 14 wet days. Mid-June has 19 hours 26 minutes of daylight at the Knik River, so in summer the light does not limit when you fly.
 
 ### September: fall color and the end of summer
 
-Travel Alaska says Southcentral Alaska's fall colors peak in September. Paddleboarding and summer ice climbing run until September 15, but the dogsled camps have closed. It is about as wet as August around Palmer, with 2.08 inches of rain over about 13 wet days, and average highs fall to 56°F, so bring a warmer layer. Alaska Helicopter Tours sells fall for "the gorgeous colors of fall and thinner crowds than the other seasons."
+Travel Alaska says Southcentral Alaska's [fall colors peak in September](https://www.travelalaska.com/explore-alaska/articles/best-places-to-view-fall-colors-in-alaska). Paddleboarding and summer ice climbing run until September 15, but the dogsled camps have closed. It is about as wet as August around Palmer, with 2.08 inches of rain over about 13 wet days, and average highs fall to 56°F, so bring a warmer layer. Alaska Helicopter Tours sells fall for ["the gorgeous colors of fall and thinner crowds than the other seasons."](https://www.alaskahelicoptertours.com/when-to-go/)
 
 ### October and November: first snow, shorter days
 
@@ -108,7 +107,7 @@ Landing flights continue, but the summer activity tours have stopped. Snow retur
 
 ### December to March: snow and ice caves
 
-The glacier is white, and this is the season for the tours you cannot do in summer; our guide to [winter glacier helicopter tours](/guides/winter-glacier-helicopter-tours-from-anchorage/) compares them one by one. Outbound runs its Winter Ice Cave Adventure from December to March, and Alaska Helicopter Tours runs winter ice climbing from December 15 to March 31. Ice caves are natural formations that change from year to year, so no particular cave is promised. Average highs at Palmer are 22 to 34°F, and you need full winter clothing.
+The glacier is white, and this is the season for the tours you cannot do in summer; our guide to [winter glacier helicopter tours](/guides/winter-glacier-helicopter-tours-from-anchorage/) compares them one by one. Outbound runs its [Winter Ice Cave Adventure](https://outboundheli.com/winter-ice-cave-adventure/) from December to March, and Alaska Helicopter Tours runs [winter ice climbing](https://www.alaskahelicoptertours.com/glacier-ice-climbing/) from December 15 to March 31. Ice caves are natural formations that change from year to year, so no particular cave is promised. Average highs at Palmer are 22 to 34°F, and you need full winter clothing.
 
 Daylight is the main limit. Mid-December has 5 hours 25 minutes between sunrise and sunset at the Knik River, and Alaska Helicopter Tours flies only in daylight in winter, so early-morning and late-afternoon departures are not offered. By mid-March the days are back to almost 12 hours. Our daylight guide lists the [month-by-month sunrise and sunset in Anchorage](/guides/how-much-daylight-do-you-need-for-a-glacier-helicopter-tour-in-alaska/) from November to February. The northern lights are possible on winter nights, but the flights run in daylight.
 
@@ -138,7 +137,7 @@ Rain is the average total for the whole month, melted snow included, so it says 
 
 ## How the weather affects a helicopter flight
 
-A helicopter tour runs on visual flying, so the pilot needs to see. Alpine Air lists "high winds, fog, low clouds or icing conditions" as the reasons flights are delayed or cancelled. Alaska Helicopter Tours says its pilots are legal to fly down to half a mile of visibility but may reschedule when it is low, and it stops for winds over 30 knots or gusts of 15 knots or more above the steady wind. Low cloud matters twice: it can stop the flight, and it can hide the ice field and the peaks you came to see.
+A helicopter tour runs on visual flying, so the pilot needs to see. [Alpine Air lists](https://alpineairalaska.com/faq/) "high winds, fog, low clouds or icing conditions" as the reasons flights are delayed or cancelled. Alaska Helicopter Tours says its pilots are [legal to fly down to half a mile of visibility](https://www.alaskahelicoptertours.com/planning-guide/) but may reschedule when it is low, and it stops for winds over 30 knots or gusts of 15 knots or more above the steady wind. Low cloud matters twice: it can stop the flight, and it can hide the ice field and the peaks you came to see.
 
 This happens in every month. To see how often, we counted the daytime hours at Palmer airport from 2016 to 2025 with a cloud base of at least 3,000 feet and at least 5 miles of visibility. April to June came out highest, at 93 to 96%, July at 88%, and November to February lowest, at 81 to 84%, when low cloud or poor visibility was most frequent. Palmer is about 20 miles from the glacier, and the mountains around it can hold cloud when the airport is clear, so read these as a guide to the season, not a promise about a day. April and May had the most hours with gusts of 25 knots or more.
 
@@ -148,7 +147,7 @@ If a flight cannot go, the operators reschedule it or refund you; see [what happ
 
 ## The best time of day to fly
 
-There is no time of day that is reliably clearer. Asked whether to choose a morning or afternoon tour, Alaska Helicopter Tours says "it's really your preference that matters most here," and notes that afternoon temperatures "tend to be a bit higher." Outbound says the best time "all depends on what you are hoping to experience," with photographers choosing softer light and wildlife more active at some hours. The airport record agrees: at Palmer, afternoon hours were as clear as morning ones, or slightly clearer, in every month.
+There is no time of day that is reliably clearer. Asked whether to choose a morning or afternoon tour, Alaska Helicopter Tours says "it's really your preference that matters most here," and notes that afternoon temperatures "tend to be a bit higher." [Outbound says the best time](https://outboundheli.com/faqs/) "all depends on what you are hoping to experience," with photographers choosing softer light and wildlife more active at some hours. The airport record agrees: at Palmer, afternoon hours were as clear as morning ones, or slightly clearer, in every month.
 
 So choose the time that fits your day. A morning flight leaves the afternoon for the drive back or a stop in Palmer; an afternoon flight means a slower start and a little more warmth on the ice. In winter the choice narrows to the daylight hours, and Outbound, which flies from 8 a.m. to 8 p.m., notes that sunset flights are only possible in winter. The date checker above shows sunrise and sunset for your day.
 
@@ -173,30 +172,3 @@ About 88% of the people who visited Alaska in 2024–25 came in the summer seaso
 <details class="guide-faq"><summary>When are the blue meltwater pools on Knik Glacier?</summary><p>From late spring through summer. Alaska.org, in a post sponsored by Outbound Heli Adventures, puts them at mid-May through September. In winter they freeze and the glacier is covered in snow.</p></details>
 <details class="guide-faq"><summary>Is September a good time for Knik Glacier?</summary><p>Yes, if fall color matters to you. Southcentral Alaska's fall colors peak in September, landing flights continue and paddleboarding runs until September 15. It is cooler than summer, rain is about as frequent as in August, and the dogsled tours have finished.</p></details>
 <details class="guide-faq"><summary>What is the weather like at Knik Glacier?</summary><p>Colder and often windier than the valley. At Palmer, the nearest weather station, average highs are 66 to 68°F in June and July and 22 to 25°F in December and January. Pack a warm layer in any month, and use the date checker above for the forecast on your day.</p></details>
-
----
-
-## Sources and methodology
-
-<details class="guide-sources">
-<summary class="guide-sources__summary">Where each figure comes from, and where the evidence stops</summary>
-
-- **Tour seasons and weather policies:** the operators' own pages, read on October 9, 2026. Alaska Helicopter Tours: planning guide (open year-round, time-of-day answer, visibility and wind limits, rebooking and refunds), glacier tours, glacier dogsledding (May 1–August 31), paddleboarding (May 15–September 15), ice climbing (May 15–September 15 and December 15–March 31) and its when-to-go page. Outbound Heli Adventures: homepage (year-round flightseeing), Knik Glacier Explorer, Winter Ice Cave Adventure (December–March) and FAQ (8 a.m. to 8 p.m., time of day, weather calls, ice caves from late fall). Alpine Air Alaska: FAQ (year-round except Thanksgiving and Christmas, causes of cancellation, rebooking) and its dogsledding page (May 15–August 30).
-- **Meltwater pools:** Alaska.org, "Into the Blue", a post sponsored by Outbound Heli Adventures.
-- **Fall color:** Travel Alaska, the state's official tourism site.
-- **Weather:** NOAA's 1991–2020 U.S. Climate Normals for Palmer Municipal Airport (USW00025331), with snowfall from the Matanuska Experiment Farm station and Girdwood from the Alyeska station (USC00500243). No reanalysis figures are published here.
-- **Good-flying hours:** our own count of hourly weather reports at Palmer airport (PAAQ) from the Iowa Environmental Mesonet archive, 2016–2025, 8 a.m. to 6 p.m. local time, about 36,000 reports; a "good" hour has a cloud base of at least 3,000 feet (or none) and visibility of at least 5 miles. Morning means 8 to 11 a.m., afternoon 1 to 5 p.m.
-- **Daylight:** computed with the NOAA solar algorithm for the Knik River base (61.48°N, 148.75°W) in Alaska time, for the 15th of each month in 2027.
-- **Visitors:** Alaska Visitor Volume 2024–25 (McKinley Research for the Alaska Travel Industry Association), as reported by KTOO on October 22, 2025.
-- **Ratings and review counts:** GetYourGuide, refreshed in October 2026.
-
-**Where the evidence stops:**
-
-- The weather figures are 30-year averages for Palmer, on the valley floor about 20 miles from the glacier, not a forecast; on the ice it is colder and often windier.
-- None of the three operators we checked publishes how many flights are cancelled by month, and NOAA publishes no normals for cloud base or visibility. The good-flying count comes from an airport, not the glacier, and is not a record of flights flown.
-- None of the three operators we checked publishes departure times, apart from Outbound's 8 a.m. to 8 p.m. window.
-- Alaska Helicopter Tours publishes no dates for ice caves; Outbound's run from December to March. Ice caves change from year to year.
-- The visitor figures cover all of Alaska for one year (2024–25) and were read second-hand; the state's own page could not be opened. They are a proxy for how busy Alaska is, not a count of helicopter passengers.
-- There is no month-by-month price series for these tours, so the page says nothing about cheaper months.
-
-</details>

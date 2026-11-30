@@ -142,7 +142,7 @@ The Knik Glacier helicopter season continues through winter, but four months tha
 | **January** | Midwinter snow and ice, with the days slowly lengthening | Protect your plans against weather delays and avoid tight onward connections |
 | **February** | More daylight than December and the same winter glacier conditions | A good month to pair a glacier flight with other winter activities |
 
-In Anchorage on the December 21 solstice, daylight lasts about 5 hours 28 minutes, with sunrise around 10:13 a.m. and sunset around 3:41 p.m. That is why a midwinter helicopter tour can't be scheduled like a midsummer one; see [what time of day to fly in winter](/guides/how-much-daylight-do-you-need-for-a-glacier-helicopter-tour-in-alaska/). The actual flight window depends on the operator and the weather, and Palmer's sunrise and sunset differ by a few minutes from Anchorage's.
+In Anchorage on the [December 21 solstice](https://www.alaska.org/advice/shortest-day-in-alaska), daylight lasts about 5 hours 28 minutes, with sunrise around 10:13 a.m. and sunset around 3:41 p.m. That is why a midwinter helicopter tour can't be scheduled like a midsummer one; see [what time of day to fly in winter](/guides/how-much-daylight-do-you-need-for-a-glacier-helicopter-tour-in-alaska/). The actual flight window depends on the operator and the weather, and Palmer's sunrise and sunset differ by a few minutes from Anchorage's.
 
 A tour page saying *year-round* means the operator sells that product in winter. It doesn't mean daily departures, guaranteed seats or flights in poor visibility.
 
@@ -219,7 +219,7 @@ Winter adds a few practical points:
 
 **The pilot may change the landing site.** Another stop can still give you blue ice and a safe place to step out, but it may look less like the summer photos. Ask what the booking promises in that case.
 
-**Visibility and icing matter.** Alaska Helicopter Tours lists high wind, fog, low cloud and icing among the conditions that can delay or cancel a departure. The operator's safety call comes before your plans.
+**Visibility and icing matter.** [Alaska Helicopter Tours lists high wind, fog, low cloud and icing](https://www.alaskahelicoptertours.com/planning-guide/) among the conditions that can delay or cancel a departure. The operator's safety call comes before your plans.
 
 **The helicopter has seat and weight limits.** You may be weighed at check-in, and seats are assigned for safe weight and balance. Check any comfort-seat charge, per-seat limit and group minimum in the booking details; Outbound, for example, books a minimum of two guests and caps each seat at 300 pounds.
 
@@ -320,16 +320,5 @@ For a short trip, choose the year-round {{< gyg-link tour="147264" >}}Knik Glaci
 [Explore Knik Glacier helicopter tours and compare booking options](/knik-glacier-helicopter-tours/).
 
 ---
-
-## Sources and editorial notes
-
-This is a planning guide based on research, not a first-person tour review. Product descriptions, prices and seasons were checked on November 2, 2026. Published prices are indicative; we did not confirm availability or landing sites for a particular date. Glacier conditions change, and the pilot and guides decide what access is safe.
-
-- [Alaska Helicopter Tours: Glacier Tours](https://www.alaskahelicoptertours.com/glacier-tours/): current products, starting prices, year-round seasons, flight times and general winter equipment advice.
-- [Alaska Helicopter Tours: Planning Guide](https://www.alaskahelicoptertours.com/planning-guide/): weather cancellations, daylight, baggage, passenger and aircraft rules, and transfers.
-- [Outbound Heli Adventures: Knik Glacier Explorer](https://outboundheli.com/knik-glacier-explorer/): year-round season, winter glacier-top versus alternative landings, price, length, location and equipment.
-- [Alaska.org: How to See the Knik Glacier](https://www.alaska.org/detail/knik-glacier): an independent regional overview of the glacier and the main flightseeing operators.
-- [Alaska.org: Shortest Day in Alaska](https://www.alaska.org/advice/shortest-day-in-alaska): Anchorage solstice sunrise, sunset and daylight.
-- [Outbound Heli Adventures: Winter Ice Cave Adventure](https://outboundheli.com/winter-ice-cave-adventure/): a separate guided winter tour for exploring ice caves.
 
 *Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

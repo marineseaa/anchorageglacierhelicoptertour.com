@@ -75,7 +75,7 @@ A standard winter trip follows a simple pattern: check in, get the safety briefi
 
 Alaska Helicopter Tours' {{< gyg-link tour="147264" >}}Knik Glacier Landing{{< /gyg-link >}} currently lists:
 
-- **From $479 per person** on the operator's own site.
+- **From $479 per person** on [the operator's own site](https://www.alaskahelicoptertours.com/glacier-tours/).
 - **One hour in total**, with about **30 minutes of flight time**.
 - **One planned glacier landing**.
 - Departure from **Alaska Glacier Lodge** in the Knik River Valley near Palmer.
@@ -117,13 +117,13 @@ If that sounds like you, Matanuska may be the better winter trip.
 
 You reach Matanuska Glacier by road along the Glenn Highway, northeast of Anchorage. The big advantage is that you drive to a private glacier access point without flying. On a guided tour, you spend your time on the ice, learning about it and exploring formations at walking pace.
 
-Matanuska Glacier Access says entry to the glacier through its property is guided only. A nearby public recreation site, a highway viewpoint or a view from the road does not let you walk onto the ice on your own.
+<a href="https://glacieraccess.com/" target="_blank" rel="nofollow noopener">Matanuska Glacier Access</a> says entry to the glacier through its property is guided only. A nearby public recreation site, a highway viewpoint or a view from the road does not let you walk onto the ice on your own.
 
 ### What the self-drive winter tour involves
 
 <a href="https://glacier-tours.com/guided-alaska-glaciers-tours/" target="_blank" rel="nofollow noopener">Glacier Tours</a> sells guided glacier walks year-round from $160 per adult on its current booking and price pages. Its page lists two lengths, about 1.5 to 2 hours and 2 to 3 hours, and the route depends on conditions.
 
-The operator's winter information describes one helpful winter detail: when snow and terrain allow, guests ride toward the glacier face in a sleigh towed by a snowmobile, then follow a guided route among the ice formations. That cuts some of the walk in, but the ground is still uneven and slippery.
+<a href="https://glacier-tours.com/info/" target="_blank" rel="nofollow noopener">The operator's winter information</a> describes one helpful winter detail: when snow and terrain allow, guests ride toward the glacier face in a sleigh towed by a snowmobile, then follow a guided route among the ice formations. That cuts some of the walk in, but the ground is still uneven and slippery.
 
 The operator says gear and access fees are included, with traction and helmets supplied as needed. Its winter page mentions ice caves when they are open; no cave or route is guaranteed.
 
@@ -157,7 +157,7 @@ The drawback of the self-drive Matanuska trip is the winter drive. If you are st
 
 907 Tours Alaska's {{< gyg-link tour="25493" >}}Matanuska Glacier Full-Day Tour{{< /gyg-link >}} lists:
 
-- **From $329 per adult**, and $259 for children 14 and under on 907 Tours' own site.
+- **From $329 per adult**, and $259 for children 14 and under on <a href="https://www.907toursalaska.com/glacier-hike-day-tour-winter" target="_blank" rel="nofollow noopener">907 Tours' own site</a>.
 - **Hotel pickup** from participating Anchorage hotels.
 - A **10-hour day** starting around **8 a.m.**
 - About **2.5 to 3 hours on the glacier** with a guide, depending on conditions.
@@ -196,7 +196,7 @@ Before you leave, check:
 - Your operator's latest message on whether the tour is running.
 - Your rental company's approved roads, winter tires and roadside assistance.
 
-Alaska 511 warns that winter conditions can vary sharply along the same highway and change after a report is posted. Don't drive on into unsafe conditions because you have already paid for a glacier ticket.
+Alaska 511 warns that [winter conditions can vary sharply](https://511.alaska.gov/about/wtaInfo) along the same highway and change after a report is posted. Don't drive on into unsafe conditions because you have already paid for a glacier ticket.
 
 ## Which glacier is better for ice caves in December, January and February?
 
@@ -341,7 +341,7 @@ On **Matanuska walks**, the guide picks a route around crevasses, uneven ground 
 
 On the **road**, winter driving can be the biggest everyday hazard. Check the [Alaska 511 map](https://511.alaska.gov/) and the forecast, use a properly equipped vehicle, and consider a tour with pickup if you have little winter driving experience. Alaska 511 advises against travel when conditions are very difficult or hazardous.
 
-Before booking, check what happens if the weather stops the trip. Alaska Helicopter Tours says tours it cancels for weather or safety can be rescheduled or fully refunded. Cancelling yourself is a different matter and depends on timing. Matanuska tour providers and Anchorage transfer companies have their own terms, so read the booking conditions instead of assuming every glacier trip works the same way.
+Before booking, check what happens if the weather stops the trip. Alaska Helicopter Tours says tours it cancels for weather or safety can be [rescheduled or fully refunded](https://www.alaskahelicoptertours.com/planning-guide/). Cancelling yourself is a different matter and depends on timing. Matanuska tour providers and Anchorage transfer companies have their own terms, so read the booking conditions instead of assuming every glacier trip works the same way.
 
 More detail: [do glacier helicopter tours fly in snow?](/guides/do-glacier-helicopter-tours-fly-in-snow-winter-weather-delays-cancellations/)
 
@@ -429,19 +429,5 @@ A Matanuska guided walk by road avoids the helicopter. Glacier terrain can still
 - [Winter glacier helicopter tours from Anchorage](/guides/winter-glacier-helicopter-tours-from-anchorage/): every winter option in one guide.
 - [Can you visit a glacier near Anchorage in winter?](/guides/can-you-visit-a-glacier-near-anchorage-in-winter/)
 - [Winter glacier landing vs ice cave tour](/guides/winter-glacier-landing-vs-ice-cave-tour-alaska/)
-
-## Sources and checks
-
-These are the main operator and public agency sources for this guide, checked in November 2026. Prices, seasons and policies can change, so check again before you travel.
-
-- [Alaska Helicopter Tours: Glacier Tours](https://www.alaskahelicoptertours.com/glacier-tours/): one-landing and three-landing Knik flight descriptions, lengths, starting prices and year-round season.
-- [Alaska Helicopter Tours: Planning Guide](https://www.alaskahelicoptertours.com/planning-guide/): cancellation policy and transfers.
-- [Alaska Helicopter Tours: Winter Glacier Exploration](https://www.alaskahelicoptertours.com/winter-glacier-exploration/): $1,049 starting price, December 15 to March 14 season and the note that ice cave formations are not always available.
-- [Glacier Tours: guided Matanuska Glacier tours](https://glacier-tours.com/guided-alaska-glaciers-tours/): current $160 adult price, tour lengths and drive time from Anchorage.
-- [Glacier Tours: Matanuska winter visitor information](https://glacier-tours.com/info/): winter access, the sleigh ride and logistics.
-- [Matanuska Glacier Access](https://glacieraccess.com/): guided-only entry and the access location.
-- [907 Tours Alaska: winter Matanuska Glacier hike](https://www.907toursalaska.com/glacier-hike-day-tour-winter): $329 adult and $259 youth prices, the 10-hour day, hotel pickup and the recommended age of 8.
-- [Alaska Department of Natural Resources: Matanuska Glacier State Recreation Site](https://dnr.alaska.gov/parks/aspunits/matsu/matsuglsrs.htm): a viewing area without glacier access.
-- [Alaska 511: winter travel information](https://511.alaska.gov/about/wtaInfo): winter driving and road conditions.
 
 *Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*
