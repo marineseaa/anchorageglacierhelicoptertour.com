@@ -146,6 +146,8 @@ Make it your main daytime plan, especially in December and early January. Confir
 
 ## Sample winter schedules from Anchorage
 
+Want the whole day mapped out, transfers included? See [one day in Anchorage in winter](/guides/one-day-in-anchorage-in-winter-glacier-helicopter-tour/).
+
 These are sample days only. The flight times in them are not confirmed seats or departures, and an operator may not fly at that hour. Check the live booking calendar and allow extra driving time for winter weather.
 
 ### Example A: December single-landing tour

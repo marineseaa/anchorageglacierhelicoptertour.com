@@ -301,6 +301,8 @@ Our [glacier helicopter clothing guide](/guides/what-to-wear-on-an-alaska-glacie
 
 ## Three one-day winter plans from Anchorage
 
+For an hour-by-hour itinerary with daylight windows and transfers, see [one day in Anchorage in winter with a glacier helicopter tour](/guides/one-day-in-anchorage-in-winter-glacier-helicopter-tour/).
+
 ### Plan A: a glacier landing without a long hike
 
 Best for first-time visitors, couples and anyone with a free half-day.
@@ -404,6 +406,7 @@ Cancellation, rebooking and refund rules vary by operator and booking site, so r
 - [Best Knik Glacier Helicopter Tour in Winter: Single Landing vs Grand Knik vs Guided](/guides/best-knik-glacier-helicopter-tour-in-winter-single-vs-grand-vs-guided/)
 - [Winter Helicopter Tour Prices near Anchorage](/guides/winter-helicopter-tour-prices-near-anchorage/)
 - [Best Time for an Anchorage Glacier Helicopter Tour](/guides/best-time-for-an-anchorage-glacier-helicopter-tour/)
+- [One Day in Anchorage in Winter with a Glacier Helicopter Tour](/guides/one-day-in-anchorage-in-winter-glacier-helicopter-tour/)
 
 ## Sources and editorial notes
 
