@@ -21,7 +21,7 @@ No rule says a passenger needs a set number of daylight hours. The operator's wi
 
 Many Knik Glacier helicopter tours leave from near Palmer, outside Anchorage, so the drive, winter road conditions and check-in all go into your schedule too.
 
-This guide covers November 2026 to February 2027, with sample days and what to do if low cloud or snow threatens your departure.
+This guide covers November 2026 to February 2027, with sample days and what to do if low cloud or snow threatens your departure. For November planning, see [which glacier tours run in November](/guides/anchorage-glacier-helicopter-tours-in-november/).
 
 **Our short advice:** in December and early January, ask for a late-morning or early-afternoon departure, and book it early in your Anchorage stay so you have a backup day. Don't assume a 4:30 p.m. or 6:30 p.m. time shown on a summer listing runs in winter. The operator, not a sunrise calculator, decides which departures it can fly.
 

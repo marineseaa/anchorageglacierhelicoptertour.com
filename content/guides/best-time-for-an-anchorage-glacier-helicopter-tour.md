@@ -44,7 +44,6 @@ ogImage: "/images/best-time-for-an-anchorage-glacier-helicopter-tour-hook.webp"
 <li><b>1.00 in / 2.32 in<span class="sr-only">:</span></b> Average rainfall at Palmer in June and August, so pack rain gear for a late-summer flight</li>
 <li><b>88%<span class="sr-only">:</span></b> Share of Alaska's 2024–25 visitors who came from May to September, so book summer flights ahead if your dates are fixed</li>
 </ul>
-<p class="guide-answer__cta"><a class="btn-primary btn-sm guide-answer__cta-link" href="https://www.getyourguide.com/anchorage-l978/anchorage-knik-glacier-helicopter-tour-with-landing-t147264/" data-gyg-href="https://www.getyourguide.com/anchorage-l978/anchorage-knik-glacier-helicopter-tour-with-landing-t147264/" target="_blank" rel="sponsored nofollow noopener noreferrer">Check landing flight dates</a></p>
 </div>
 
 <!--more-->
@@ -103,7 +102,7 @@ Travel Alaska says Southcentral Alaska's [fall colors peak in September](https:/
 
 ### October and November: first snow, shorter days
 
-Landing flights continue, but the summer activity tours have stopped. Snow returns in October, about 4 inches in an average month near Palmer, average highs drop from 42°F to 29°F, and daylight shrinks from about 10 hours in mid-October to 7 hours by mid-November. Outbound Heli Adventures says it usually offers ice-cave visits in place of a landing on the glacier surface from late fall.
+Landing flights continue, but the summer activity tours have stopped. Snow returns in October, about 4 inches in an average month near Palmer, average highs drop from 42°F to 29°F, and daylight shrinks from about 10 hours in mid-October to 7 hours by mid-November. Outbound Heli Adventures says it usually offers ice-cave visits in place of a landing on the glacier surface from late fall. Our guide to [which tours run in November](/guides/anchorage-glacier-helicopter-tours-in-november/) lists the flights you can book that month.
 
 ### December to March: snow and ice caves
 

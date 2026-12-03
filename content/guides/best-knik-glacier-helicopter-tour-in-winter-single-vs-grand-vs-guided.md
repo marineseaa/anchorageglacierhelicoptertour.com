@@ -134,7 +134,7 @@ Book the walk if your ideal day is active and you want to learn about the ice mo
 
 It is not a short photo stop, and the moderate rating matters. You need good boots and winter clothing and should be steady on uneven, icy ground. If you would rather walk as little as possible, choose a landing tour and ask the operator about access needs.
 
-If you travel in November, skip this one: the season starts on December 15. Look at the year-round single- and multi-landing flights instead.
+If you travel in November, skip this one: the season starts on December 15. Look at the [year-round single- and multi-landing flights](/guides/anchorage-glacier-helicopter-tours-in-november/) instead.
 
 The walk, the ice caves and snowshoeing are covered in more detail in our guide to [winter glacier helicopter tours from Anchorage](/guides/winter-glacier-helicopter-tours-from-anchorage/).
 
