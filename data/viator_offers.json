@@ -54,5 +54,19 @@
     "reviewCount": 160,
     "checkedAt": "2026-11-26",
     "why": "The GetYourGuide listing (t1107685) has no reviews."
+  },
+  {
+    "code": "329560P10",
+    "title": "Winter Ice Cave Helicopter Adventure - 1 Landing - Anchorage Area",
+    "supplier": "Outbound Heli Adventures",
+    "departs": "Palmer",
+    "duration": "2 hours",
+    "landing": true,
+    "url": "https://www.viator.com/tours/Alaska/Winter-Ice-Cave-Helicopter-Adventure-1-Landing-Anchorage-Area/d270-329560P10",
+    "fromPrice": 619,
+    "rating": 5.0,
+    "reviewCount": 2,
+    "checkedAt": "2026-12-04",
+    "why": "Not sold on GetYourGuide (no ice-cave tour listed for Anchorage or Palmer)."
   }
 ]
