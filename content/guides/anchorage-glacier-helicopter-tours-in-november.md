@@ -44,7 +44,7 @@ Two winter-only tours don't run in November:
 
 An operator may set up a private or specialist trip before its public season starts, but only if you arrange it with them directly. Don't book a scenic flight expecting it to turn into a guided hike, an ice climb or a walk into an ice cave.
 
-For every cold-season option side by side, see our [winter glacier helicopter tours from Anchorage guide](/guides/winter-glacier-helicopter-tours-from-anchorage/). If your dates can slide into December, our [winter glacier landing vs ice cave tour](/guides/winter-glacier-landing-vs-ice-cave-tour-alaska/) guide explains what each trip includes.
+For every cold-season option side by side, see our [winter glacier helicopter tours from Anchorage guide](/guides/winter-glacier-helicopter-tours-from-anchorage/). If your dates can [slide into December](/guides/anchorage-glacier-helicopter-tours-in-december/), our [winter glacier landing vs ice cave tour](/guides/winter-glacier-landing-vs-ice-cave-tour-alaska/) guide explains what each trip includes.
 
 <img class="hook-image" src="/images/knik-glacier-winter-snow-landing-helicopters.webp" alt="Passengers in winter jackets walking across a snow-covered landing area toward two red helicopters below snowy mountains" width="1600" height="800" loading="lazy">
 

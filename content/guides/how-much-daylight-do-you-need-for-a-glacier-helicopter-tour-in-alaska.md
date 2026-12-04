@@ -255,7 +255,7 @@ On November 1, Anchorage has about eight and a half hours of daylight; by mid-mo
 
 ### December 2026: plan the day around the flight
 
-December is the hardest of the four months to plan around. Near the solstice, the sun rises at 10:13 a.m. and sets at 3:41 p.m. in Anchorage. A four-hour trip is hard to schedule, especially with weather delays or longer time on the ground.
+December is the hardest of the four months to plan around; see [what flies in December](/guides/anchorage-glacier-helicopter-tours-in-december/). Near the solstice, the sun rises at 10:13 a.m. and sets at 3:41 p.m. in Anchorage. A four-hour trip is hard to schedule, especially with weather delays or longer time on the ground.
 
 **What to book:** make the glacier tour your main daytime plan. Choose the shortest practical transfer and keep a free day for rebooking. On a first winter visit, a short landing or a two-hour guided trip fits more easily than a long climbing day.
 

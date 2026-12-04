@@ -160,7 +160,7 @@ November brings [colder temperatures, snow and quickly shortening days](https://
 
 ### December: ice-cave season begins, with the shortest days
 
-Outbound's ice-cave tours start in December, and Alaska Helicopter Tours' Winter Glacier Exploration and ice climbing start on December 15. December also has the least daylight: on the [December 21 solstice](https://www.alaska.org/advice/shortest-day-in-alaska), Anchorage gets about 5 hours 28 minutes between sunrise (about 10:13 a.m.) and sunset (about 3:41 p.m.).
+Outbound's ice-cave tours start in December, and Alaska Helicopter Tours' Winter Glacier Exploration and ice climbing start on December 15; our guide to [December glacier helicopter tours](/guides/anchorage-glacier-helicopter-tours-in-december/) shows which tours fly on which December dates. December also has the least daylight: on the [December 21 solstice](https://www.alaska.org/advice/shortest-day-in-alaska), Anchorage gets about 5 hours 28 minutes between sunrise (about 10:13 a.m.) and sunset (about 3:41 p.m.).
 
 **How to plan it:** book a midday slot, plan your drive with care and don't schedule a helicopter trip right after a flight arrives.
 
