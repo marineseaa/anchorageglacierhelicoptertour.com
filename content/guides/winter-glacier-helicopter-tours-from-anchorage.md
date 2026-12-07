@@ -166,7 +166,7 @@ Outbound's ice-cave tours start in December, and Alaska Helicopter Tours' Winter
 
 ### January: deep winter and ice formations
 
-January suits ice caves and guided glacier walks well. Ice climbing also runs, booked on request, and the days are still short, which limits flight times.
+January suits ice caves and guided glacier walks well. Ice climbing also runs, booked on request, and the days are still short, which limits flight times. See our [January glacier helicopter tour guide](/guides/anchorage-glacier-helicopter-tours-in-january/).
 
 **How to plan it:** pick a tour that is clearly offered on your date; much of the summer catalog, such as glacier dogsledding and paddleboarding, does not run in winter.
 

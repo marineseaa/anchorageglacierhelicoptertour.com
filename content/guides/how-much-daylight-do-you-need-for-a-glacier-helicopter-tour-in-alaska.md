@@ -261,7 +261,7 @@ December is the hardest of the four months to plan around; see [what flies in De
 
 ### January 2027: still short, improving steadily
 
-Early January is much like December. By January 15, Anchorage has about six and a half hours of daylight, and earlier sunrises and later sunsets give you more choice as the month goes on.
+Early January is much like December. By January 15, Anchorage has about six and a half hours of daylight, and earlier sunrises and later sunsets give you more choice as the month goes on. For tours, prices and weather that month, see [glacier tours in January](/guides/anchorage-glacier-helicopter-tours-in-january/).
 
 **What to book:** late morning or midday, especially in the first half of the month. A long tour works only if the operator offers a suitable slot and the conditions allow it.
 

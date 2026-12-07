@@ -343,7 +343,7 @@ December suits you if you want winter landscapes and can be flexible about the f
 
 It's a poor month if you want the summer glacier with turquoise meltwater pools, if you have one fixed afternoon and no spare day, or if you won't accept a different landing spot. It's a strong month if your priorities are snowy mountains, winter photography, a guided ice cave and reaching remote terrain by helicopter.
 
-If your dates can move beyond December, winter is fully set in by January, while February brings steadily longer days. Our [winter glacier helicopter tours from Anchorage](/guides/winter-glacier-helicopter-tours-from-anchorage/) guide covers the whole winter season, and the [November tour guide](/guides/anchorage-glacier-helicopter-tours-in-november/) is for travellers arriving before the ice cave season starts.
+If your dates can move beyond December, winter is fully set in by January (see our [January glacier flights](/guides/anchorage-glacier-helicopter-tours-in-january/) guide), while February brings steadily longer days. Our [winter glacier helicopter tours from Anchorage](/guides/winter-glacier-helicopter-tours-from-anchorage/) guide covers the whole winter season, and the [November tour guide](/guides/anchorage-glacier-helicopter-tours-in-november/) is for travellers arriving before the ice cave season starts.
 
 ## How to choose and book the right December helicopter tour
 
