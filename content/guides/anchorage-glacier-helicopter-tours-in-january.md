@@ -324,7 +324,7 @@ If you have even less time, see [one day in Anchorage in winter: can you fit in 
 | Main planning challenge | Very short days and holiday schedules | Cold, winter weather and short days early in the month | Still winter weather; busier around events |
 | Who might prefer it | Christmas travellers | People who want a deep-winter landscape | Travelers who want more daylight and still want snow |
 
-Choose January if your dates are fixed and you want ice features, snowy mountains and the full range of winter tours. Choose late January or February if your dates are flexible and you want more daylight. Don't pick a week because you expect fewer cancellations; nothing makes one winter week reliably flyable.
+Choose January if your dates are fixed and you want ice features, snowy mountains and the full range of winter tours. Choose late January or [February](/guides/anchorage-glacier-helicopter-tours-in-february/) if your dates are flexible and you want more daylight. Don't pick a week because you expect fewer cancellations; nothing makes one winter week reliably flyable.
 
 For the months before, read our [November glacier helicopter tour guide](/guides/anchorage-glacier-helicopter-tours-in-november/) and [December glacier helicopter tour guide](/guides/anchorage-glacier-helicopter-tours-in-december/).
 

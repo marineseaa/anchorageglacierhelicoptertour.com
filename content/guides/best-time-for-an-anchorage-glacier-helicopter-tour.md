@@ -118,7 +118,7 @@ April is the driest month at Palmer, with 0.30 inches of rain, and the days leng
 <thead><tr><th scope="col">Month</th><th scope="col">Average high / low, Palmer</th><th scope="col">Rain in the month, Palmer</th><th scope="col">Daylight, mid-month, Knik River</th><th scope="col">Glacier tours running</th></tr></thead>
 <tbody>
 <tr><td>January<span class="sr-only">:</span></td><td>22°F / 8°F</td><td>0.65 in</td><td>6 h 20 min</td><td>Landing flights, ice caves, ice climbing</td></tr>
-<tr><td>February<span class="sr-only">:</span></td><td>28°F / 13°F</td><td>0.70 in</td><td>9 h 02 min</td><td>Landing flights, ice caves, ice climbing</td></tr>
+<tr><td><a href="/guides/anchorage-glacier-helicopter-tours-in-february/">February</a><span class="sr-only">:</span></td><td>28°F / 13°F</td><td>0.70 in</td><td>9 h 02 min</td><td>Landing flights, ice caves, ice climbing</td></tr>
 <tr><td>March<span class="sr-only">:</span></td><td>34°F / 17°F</td><td>0.47 in</td><td>11 h 45 min</td><td>Landing flights, ice caves, ice climbing</td></tr>
 <tr><td>April<span class="sr-only">:</span></td><td>48°F / 30°F</td><td>0.30 in</td><td>14 h 45 min</td><td>Landing flights</td></tr>
 <tr><td>May<span class="sr-only">:</span></td><td>59°F / 39°F</td><td>0.62 in</td><td>17 h 33 min</td><td>Dogsledding from May 1, paddleboarding from May 15, landing flights</td></tr>
