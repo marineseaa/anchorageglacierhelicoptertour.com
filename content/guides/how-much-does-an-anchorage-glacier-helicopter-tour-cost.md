@@ -29,7 +29,7 @@ Between $520 and $1,470 per person, which is a wide enough spread to be useless 
 
 **$520 – $629: a glacier landing, and nothing else.** The [Palmer flight](/tours/from-palmer-knik-glacier-helicopter-tour/) is $520 for a 40 to 45-minute flight and forty-five minutes on Knik Glacier with microspikes. The [flagship landing tour](/tours/anchorage-knik-glacier-helicopter-tour-with-landing/) is $522 for a one-hour flight with thirty minutes on the ice. South of Anchorage, the one-hour {{< gyg-link tour="1107685" >}}Girdwood: Chugach Mountains Helicopter Flight with Landing{{< /gyg-link >}} is $629 for fifteen to twenty minutes on the ice. These three are the reason nobody should assume a glacier landing is out of reach. The only helicopter ride that costs less is a 30-minute scenic flight with no landing, which our [guide to cheap helicopter tours](/guides/cheap-helicopter-tours-in-alaska/) compares with them.
 
-**$760 – $850: more airtime, more landings, or a dog camp.** The [Grand tour](/tours/anchorage-grand-knik-glacier-helicopter-tour-with-landings/) is $762 for two hours and three touchdowns. The [Girdwood dogsledding tour](/tours/anchorage-helicopter-glacier-dogsledding-tour/) is $769 and the [90-minute two-landing flight](/tours/anchorage-90-min-flight-with-2-landings/) is $844. The [Knik valley dogsled tour](/tours/anchorage-area-helicopter-and-glacier-dogsled-tour/) is $816.
+**$760 – $850: more airtime, more landings, or a dog camp.** The [Grand tour](/tours/anchorage-grand-knik-glacier-helicopter-tour-with-landings/) is $762 for two hours and three touchdowns. The [Girdwood dogsledding tour](/tours/anchorage-helicopter-glacier-dogsledding-tour/) is $819 and the [90-minute two-landing flight](/tours/anchorage-90-min-flight-with-2-landings/) is $844. The [Knik valley dogsled tour](/tours/anchorage-area-helicopter-and-glacier-dogsled-tour/) is $816.
 
 **$1,416 – $1,470: a technical half-day.** The [ice-climbing](/tours/anchorage-knik-glacier-helicopter-and-ice-climbing-tour/) tour is $1,416 and the [paddleboarding](/tours/anchorage-knik-glacier-helicopter-and-paddleboarding-tour/) tour $1,470. Four hours, an instructor or guide team, a full kit of technical equipment, and lunch.
 
@@ -70,7 +70,7 @@ Figures below are per person unless marked otherwise, based on this site's curre
 
 **Couple wanting a longer, multi-landing flight:** budget roughly **$1,524** for the [Grand Knik tour](/tours/anchorage-grand-knik-glacier-helicopter-tour-with-landings/) at $762 each.
 
-**Couple wanting helicopter dog sledding:** roughly **$1,538–$1,632**, depending on whether you fly from [Girdwood](/tours/anchorage-helicopter-glacier-dogsledding-tour/) ($769pp) or the [Knik valley](/tours/anchorage-area-helicopter-and-glacier-dogsled-tour/) ($816pp).
+**Couple wanting helicopter dog sledding:** roughly **$1,632–$1,638**, depending on whether you fly from [Girdwood](/tours/anchorage-helicopter-glacier-dogsledding-tour/) ($819pp) or the [Knik valley](/tours/anchorage-area-helicopter-and-glacier-dogsled-tour/) ($816pp).
 
 **Family of four on the flagship landing tour:** budget from **$2,088** before checking whether every child needs a full seat — see below.
 
@@ -102,7 +102,7 @@ Per hour of your holiday, the numbers are closer than they look. Per dollar, the
 
 ### How much is a helicopter ride in Alaska?
 
-Near Anchorage, $520 to $1,470 per person for a glacier tour, depending on flight length and whether an activity is attached. A straight landing flight is $520 to $844; a guided half-day with dogsledding, paddleboarding or ice climbing is $769 to $1,470. Prices elsewhere in Alaska — Juneau, Seward, Denali — sit in similar bands.
+Near Anchorage, $520 to $1,470 per person for a glacier tour, depending on flight length and whether an activity is attached. A straight landing flight is $520 to $844; a guided half-day with dogsledding, paddleboarding or ice climbing is $816 to $1,470. Prices elsewhere in Alaska — Juneau, Seward, Denali — sit in similar bands.
 
 ### Why do prices vary so much between similar-sounding tours?
 
@@ -122,7 +122,7 @@ The listed starting prices on this site are the operators' own "from" figures an
 
 ### Is the most expensive tour the best one?
 
-No. The best-value tour depends on what you actually want. Someone taking their first helicopter flight and wanting to stand on a glacier is best served by the $520–$522 landing tours. A photographer chasing maximum aerial scenery is better matched to the $762 [Grand tour](/tours/anchorage-grand-knik-glacier-helicopter-tour-with-landings/) and its three landings. Someone who has always wanted to go dog sledding is better matched to the $769–$816 dog-sled tours. The most expensive tour on this site ($1,470) buys a four-hour guided activity, not a better version of the basic flight.
+No. The best-value tour depends on what you actually want. Someone taking their first helicopter flight and wanting to stand on a glacier is best served by the $520–$522 landing tours. A photographer chasing maximum aerial scenery is better matched to the $762 [Grand tour](/tours/anchorage-grand-knik-glacier-helicopter-tour-with-landings/) and its three landings. Someone who has always wanted to go dog sledding is better matched to the $816–$819 dog-sled tours. The most expensive tour on this site ($1,470) buys a four-hour guided activity, not a better version of the basic flight.
 
 ### How much does a helicopter tour for two cost?
 

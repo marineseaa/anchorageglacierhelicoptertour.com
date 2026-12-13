@@ -119,7 +119,7 @@ It's significantly more expensive than straightforward flightseeing. If dog sled
 
 ### Our pick
 
-The **[Helicopter and Glacier Dogsled Tour](/tours/anchorage-area-helicopter-and-glacier-dogsled-tour/)** near Palmer gives a full hour with the dog team on the snowfield — three to four times the sled time most glacier dogsled products in Alaska allocate — plus thirty minutes of flightseeing over the Chugach, Knik Glacier and Lake George. $816, rated 4.9 from 64 guests. Book via {{< gyg-link tour="147273" >}}Anchorage Area: Helicopter and Glacier Dogsled Tour{{< /gyg-link >}}. Travelling with children, or want a shorter drive from Anchorage? The **[Girdwood dogsledding tour](/tours/anchorage-helicopter-glacier-dogsledding-tour/)** lands on Punchbowl Glacier with Mitch Seavey's IdidaRide kennel — $769, rated 5.0 from 7 guests. Book via {{< gyg-link tour="1079145" >}}Anchorage: Helicopter Glacier Dogsledding Tour{{< /gyg-link >}}.
+The **[Helicopter and Glacier Dogsled Tour](/tours/anchorage-area-helicopter-and-glacier-dogsled-tour/)** near Palmer gives a full hour with the dog team on the snowfield — three to four times the sled time most glacier dogsled products in Alaska allocate — plus thirty minutes of flightseeing over the Chugach, Knik Glacier and Lake George. $816, rated 4.9 from 64 guests. Book via {{< gyg-link tour="147273" >}}Anchorage Area: Helicopter and Glacier Dogsled Tour{{< /gyg-link >}}. Travelling with children, or want a shorter drive from Anchorage? The **[Girdwood dogsledding tour](/tours/anchorage-helicopter-glacier-dogsledding-tour/)** lands on Punchbowl Glacier with Mitch Seavey's IdidaRide kennel — $819, rated 5.0 from 7 guests. Book via {{< gyg-link tour="1079145" >}}Anchorage: Helicopter Glacier Dogsledding Tour{{< /gyg-link >}}.
 
 ### Verdict
 
@@ -245,7 +245,7 @@ The cheapest tour isn't necessarily the best value. Neither is the longest. Ask 
 
 **Choose the glacier landing if:** budget matters, you mainly want the helicopter experience, standing on a glacier is enough, you want a shorter tour, or you're already doing dog sledding elsewhere.
 
-**Choose dog sledding if:** it's a major Alaska bucket-list item, you want a longer experience, you're travelling with children who would love it, or you're comfortable spending significantly more — $769 to $816 near Anchorage, against $520 to $522 for a straight landing.
+**Choose dog sledding if:** it's a major Alaska bucket-list item, you want a longer experience, you're travelling with children who would love it, or you're comfortable spending significantly more — $816 to $819 near Anchorage, against $520 to $522 for a straight landing.
 
 ---
 

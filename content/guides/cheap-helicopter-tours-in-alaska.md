@@ -31,7 +31,7 @@ These are the lowest prices we found for each kind of helicopter tour near Ancho
 | **30-minute scenic flight, no landing** | **from $459** (Girdwood, on Viator) | The cheapest way into a helicopter |
 | **Basic glacier landing** | **from $520** on GetYourGuide; $479 on the operator's own site | Best value for most first-time visitors |
 | **Longer, multi-landing flight** | **$762** (three landings, two hours) | More scenery and several stops |
-| **Helicopter + dog sledding** | **$769 to $816** | Two bucket-list experiences in one |
+| **Helicopter + dog sledding** | **$816 to $819** | Two bucket-list experiences in one |
 | **Guided glacier activity** | **$1,416 to $1,470** (ice climbing, paddleboarding) | A half-day on the glacier with guides |
 | **Private flight** | **from $825**, sold directly by the operator | Couples and special occasions |
 
@@ -117,7 +117,7 @@ Only pay for extra landings if they show you something genuinely different.
 Dog sledding is one of the most expensive common upgrades. The jump on this site runs from:
 
 - **basic glacier landing:** $520;
-- **helicopter glacier dog sledding:** $769 from Girdwood, $816 in the Knik valley.
+- **helicopter glacier dog sledding:** $819 from Girdwood, $816 in the Knik valley.
 
 If dog sledding is already one of your Alaska bucket-list experiences, that's reasonable, and our [glacier dogsledding page](/anchorage-helicopter-glacier-dogsledding/) compares the two camps. If it isn't, don't add it just because the booking site presents it as the premium option.
 
@@ -316,7 +316,7 @@ If dog sledding is your dream, the more expensive combination can be excellent v
 
 **Longer multi-landing flight:** from **$1,524 for two**, at $762 each.
 
-**Glacier dog sledding:** from **$1,538 to $1,632 for two**, depending on whether you fly from Girdwood or the Knik valley.
+**Glacier dog sledding:** from **$1,632 to $1,638 for two**, depending on whether you fly from Girdwood or the Knik valley.
 
 Add transport if you aren't driving. Our [guide to helicopter tours for two](/guides/helicopter-tour-for-two-in-alaska/) goes through every tour for a couple.
 
@@ -443,9 +443,9 @@ For most first-time visitors, a shared single-landing glacier tour at about $480
 
 <!-- GK-AUDIT
 - Source: new-articles/08-cheap-helicopter-tours-in-alaska.md (published 2026-10-03, run 4). Built as a new page, not merged into the cost guide: the cost guide answers "how much" across this site's price bands; this page answers "what is the cheapest tour worth booking and how to save", and links to the cost guide for the bands.
-- Source figures replaced with verified ones: "$375" scenic flight -> $459 (Viator 85337P1, API 2026-10-03; alaska.org lists Alpine Air's own price lower, ~$345, not used as a headline); "$479" Knik landing kept and attributed to the operator's own site (alaskahelicoptertours.com/glacier-tours/, 2026-10-03); "$699" multi-landing and dogsledding -> $762 / $769-$816 on GYG ($749 direct for both at AHT); "$825+ private" = AHT Weddings & Elopements / Family Celebrations "from $825" (alaskahelicoptertours.com/anchorage/).
+- Source figures replaced with verified ones: "$375" scenic flight -> $459 (Viator 85337P1, API 2026-10-03; alaska.org lists Alpine Air's own price lower, ~$345, not used as a headline); "$479" Knik landing kept and attributed to the operator's own site (alaskahelicoptertours.com/glacier-tours/, 2026-10-03); "$699" multi-landing and dogsledding -> $762 / $816-$819 on GYG ($749 direct for both at AHT); "$825+ private" = AHT Weddings & Elopements / Family Celebrations "from $825" (alaskahelicoptertours.com/anchorage/).
 - $1,049 Glacier Swim & Hike and $1,349 heli-paddleboarding direct prices: alaskahelicoptertours.com (2026-10-03); not used as table headlines.
 - Alpine Air shuttle $75/pp round trip; full refund or rebook on weather cancellation — alpineairalaska.com/faq/.
-- GYG live 2026-10-03 (?currency=USD): 492083 $520 4.92/34; 147264 $522 4.99/89; 412333 $762 4.98/25; 1079145 $769; 147273 $816; 412355 $1,416; 412348 $1,470; 1107685 $620 4.93/14. Cancellation windows, $350 second-aircraft charge and lap-infant rule: data/gyg_anchorage_glacier_helicopter_10offers.json.
+- GYG live 2026-10-03 (?currency=USD): 492083 $520 4.92/34; 147264 $522 4.99/89; 412333 $762 4.98/25; 1079145 $819 (2026-12-13); 147273 $816; 412355 $1,416; 412348 $1,470; 1107685 $620 4.93/14. Cancellation windows, $350 second-aircraft charge and lap-infant rule: data/gyg_anchorage_glacier_helicopter_10offers.json.
 - Matanuska Glacier is a road-accessible guided glacier walk north of Anchorage (GYG Anchorage listings t840120, t1137042); named only as an example of a cheaper glacier walk.
 -->

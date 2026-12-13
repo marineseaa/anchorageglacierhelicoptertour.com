@@ -49,7 +49,7 @@ This is where the price splits in two.
 
 **A landing tour** buys you flight time and fifteen to forty-five minutes standing on ice. $520 to $844.
 
-**An activity tour** buys you a guided half-day, with the helicopter as the commute. $769 to $1,470. You are paying for guides, technical gear, lunch, and in the dogsled cases an entire camp of mushers and dogs living on a glacier for the season.
+**An activity tour** buys you a guided half-day, with the helicopter as the commute. $816 to $1,470. You are paying for guides, technical gear, lunch, and in the dogsled cases an entire camp of mushers and dogs living on a glacier for the season.
 
 Neither is better. They are different purchases, and people who book an activity tour expecting a scenic flight — or the reverse — are the ones who come away feeling they overpaid.
 
@@ -65,7 +65,7 @@ Neither is better. They are different purchases, and people who book an activity
 
 **Best for the longest flight: [90-min Flight with 2 Landings](/tours/anchorage-90-min-flight-with-2-landings/).** Ninety minutes through the Chugach out of Girdwood, with a glacier landing and a second stop on an alpine ridge or a mountain lake. $844, two-passenger minimum. {{< gyg-link tour="1078337" >}}Anchorage: 90-min Flight with 2 Landings{{< /gyg-link >}}.
 
-**Best with children: [Helicopter Glacier Dogsledding Tour](/tours/anchorage-helicopter-glacier-dogsledding-tour/).** Outer layers and boots provided at the hangar, small groups, sled dog puppies at the camp, and the shorter drive from town. $769. {{< gyg-link tour="1079145" >}}Anchorage: Helicopter Glacier Dogsledding Tour{{< /gyg-link >}}.
+**Best with children: [Helicopter Glacier Dogsledding Tour](/tours/anchorage-helicopter-glacier-dogsledding-tour/).** Outer layers and boots provided at the hangar, small groups, sled dog puppies at the camp, and the shorter drive from town. $819. {{< gyg-link tour="1079145" >}}Anchorage: Helicopter Glacier Dogsledding Tour{{< /gyg-link >}}.
 
 **Best if the dogs are the point: [Helicopter and Glacier Dogsled Tour](/tours/anchorage-area-helicopter-and-glacier-dogsled-tour/).** A full hour with the team on the snow rather than the fifteen or twenty minutes most glacier sled products give you. $816, 64 reviews at 4.89. {{< gyg-link tour="147273" >}}Anchorage Area: Helicopter and Glacier Dogsled Tour{{< /gyg-link >}}.
 
@@ -79,7 +79,7 @@ Neither is better. They are different purchases, and people who book an activity
 | Booking one flight and want the surest thing | [Knik Glacier Helicopter Tour with Landing](/tours/anchorage-knik-glacier-helicopter-tour-with-landing/) — $522, 4.99/5 |
 | Carrying a camera and want variety | [Grand Knik with 3 landings](/tours/anchorage-grand-knik-glacier-helicopter-tour-with-landings/) — $762 |
 | Already heading south toward Alyeska or Seward | [90-min Flight with 2 Landings](/tours/anchorage-90-min-flight-with-2-landings/) — $844 |
-| Travelling with children | [Girdwood dogsledding](/tours/anchorage-helicopter-glacier-dogsledding-tour/) — $769, gear provided |
+| Travelling with children | [Girdwood dogsledding](/tours/anchorage-helicopter-glacier-dogsledding-tour/) — $819, gear provided |
 | Here for the dogs above all | [Knik valley dogsled tour](/tours/anchorage-area-helicopter-and-glacier-dogsled-tour/) — $816, a full hour sledding |
 | Fit, cold-tolerant and after a story | [Paddleboarding](/tours/anchorage-knik-glacier-helicopter-and-paddleboarding-tour/) or [ice climbing](/tours/anchorage-knik-glacier-helicopter-and-ice-climbing-tour/) — $1,470 / $1,416 |
 | Driving south anyway and want a single glacier landing | {{< gyg-link tour="1107685" >}}Girdwood glacier landing flight{{< /gyg-link >}} — $629, one hour |

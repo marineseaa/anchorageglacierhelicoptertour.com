@@ -294,7 +294,7 @@ About 5 hours 28 minutes around the shortest day. On December 21, 2026, the sun 
 
 ### Can I book a glacier helicopter tour in December?
 
-If you pick a year-round landing flight, yes: Knik Glacier landing flights run in winter, in daylight only. Specialist trips, dates and departure times vary, so check the exact tour and its live calendar, especially around Christmas and New Year.
+If you pick a year-round landing flight, yes: Knik Glacier landing flights run in winter, in daylight only. Specialist trips, dates and departure times vary, so check the exact tour and its live calendar, especially [around Christmas and New Year](/guides/christmas-new-years-glacier-helicopter-tours-near-anchorage/).
 
 ### Is there enough daylight for Grand Knik in December?
 

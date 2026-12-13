@@ -127,7 +127,7 @@ Alpine Air's Girdwood flights include:
 - a **one-hour glacier landing**, the {{< gyg-link tour="1107685" >}}Girdwood: Chugach Mountains Helicopter Flight with Landing{{< /gyg-link >}} (from $629, no reviews on its listing when we checked in October 2026), with 15 to 20 minutes on the ice;
 - a **90-minute flight with two landings**, the {{< gyg-link tour="1078337" >}}Anchorage: 90-min Flight with 2 Landings{{< /gyg-link >}} ($844), one on glacier ice and one on a ridge or lake, although its rating rests on only four reviews so far;
 - a **Prince William Sound flight**, the {{< viator-link code="85337P5" >}}Anchorage Prince William Sound Heli Tour with Glacier Landing{{< /viator-link >}} (90 minutes, from $769 on Viator, 4.95 from 64 reviews);
-- **glacier dog sledding** on Punchbowl Glacier in summer, the {{< gyg-link tour="1079145" >}}Anchorage: Helicopter Glacier Dogsledding Tour{{< /gyg-link >}} ($769).
+- **glacier dog sledding** on Punchbowl Glacier in summer, the {{< gyg-link tour="1079145" >}}Anchorage: Helicopter Glacier Dogsledding Tour{{< /gyg-link >}} ($819).
 
 That range makes Girdwood flexible if you aren't sure you want to spend most of a day and several hundred dollars on a longer glacier adventure. You can take a short introduction to helicopter flightseeing, or make the flight the main event of the day.
 
@@ -323,7 +323,7 @@ Alpine Air's 90-minute {{< viator-link code="85337P5" >}}Prince William Sound to
 
 Both areas offer helicopter dog sledding in summer. In winter the options change; see [helicopter dog sledding in winter](/guides/can-you-go-dog-sledding-by-helicopter-in-alaska-in-winter/). The helicopter takes you up to a snowfield where dog teams can run even when the valleys below are green: the [Knik valley tour](/tours/anchorage-area-helicopter-and-glacier-dogsled-tour/) gives a full hour with the team, and Alpine Air's Punchbowl Glacier camp runs from May 15 to August 31.
 
-It's an excellent combination if dog sledding is already on your list, but it costs far more than a basic landing: $769 to $816, against $520 to $522. Our [glacier dogsledding page](/anchorage-helicopter-glacier-dogsledding/) compares the camps.
+It's an excellent combination if dog sledding is already on your list, but it costs far more than a basic landing: $816 to $819, against $520 to $522. Our [glacier dogsledding page](/anchorage-helicopter-glacier-dogsledding/) compares the camps.
 
 ## Do helicopter tours near Anchorage run in winter?
 
@@ -464,7 +464,7 @@ Knik is the better choice if the glacier landing is your main goal: there are mo
 
 ### How much are helicopter tours near Anchorage?
 
-A 30-minute scenic flight from Girdwood starts at $459 on Viator. Glacier-landing tours start at $520 on GetYourGuide, and Alaska Helicopter Tours lists its own Knik Glacier Landing from $479. Activity tours run from $769 to $1,470.
+A 30-minute scenic flight from Girdwood starts at $459 on Viator. Glacier-landing tours start at $520 on GetYourGuide, and Alaska Helicopter Tours lists its own Knik Glacier Landing from $479. Activity tours run from $816 to $1,470.
 
 ### Are there cheap helicopter rides near Anchorage?
 
@@ -497,7 +497,7 @@ Near the beginning or middle, if you can. A weather cancellation early in your s
 - Alaska Helicopter Tours: Knik Glacier Landing from $479 direct (1 hr, ~30 min flight), Grand Knik $749 direct, glacier tours year-round, Anchorage base 29979 East Knik River Road, Palmer, "45 minutes north of Anchorage", shuttle from select Anchorage stops ($89/$178 pp, planning guide rechecked 2026-11-15) — alaskahelicoptertours.com/glacier-tours/ and /anchorage/ (checked 2026-10-03). The source article's "$699" multi-landing and dogsledding figures did not match the operator (Grand Knik $749, dogsledding from $749 direct) and were not used.
 - Alpine Air Alaska: flightseeing and glacier landing tours year-round except Christmas and Thanksgiving; shuttle $75/pp round trip from any Anchorage hotel, B&B or the airport — alpineairalaska.com/faq/. Summer dogsledding May 15 - Aug 31, glacier landing 15-20 min on the ice, PWS 90 min — Alpine Air FareHarbor item descriptions (checked 2026-10-03). Landing areas Lake George, Whiteout and Colony glaciers — alaskarailroad.com helicopter glacier landing page; alaska.org Alpine Air listing (Colony Glacier or mountain ridges).
 - Viator (API, 2026-10-03): 85337P1 30-min flightseeing $459, 5.0/16; 85337P5 PWS with landing $769, 4.95/64. GYG has no 30-min flight; GYG's PWS listing t1063804 has 1 review, so Viator is linked instead.
-- GYG live (2026-10-03, ?currency=USD): 147264 $522 4.99/89; 492083 $520 4.92/34; 412333 $762 4.98/25; 147273 $816 4.89/64; 412348 $1,470 5.0/12; 412355 $1,416 no public rating; 1079145 $769 5.0/7; 1078337 $844 4.77/4; 1107685 $620 4.93/14 (Alpine Air, 1 hr, 15-20 min on the ice).
+- GYG live (2026-10-03, ?currency=USD): 147264 $522 4.99/89; 492083 $520 4.92/34; 412333 $762 4.98/25; 147273 $816 4.89/64; 412348 $1,470 5.0/12; 412355 $1,416 no public rating; 1079145 $819 5.0/7 (2026-12-13); 1078337 $844 4.77/4; 1107685 $620 4.93/14 (Alpine Air, 1 hr, 15-20 min on the ice).
 - Fixed-wing/floatplane flightseeing from Lake Hood, Anchorage (e.g. Rust's Flying Service) — alaska.org Anchorage flightseeing pages. No glacier helicopter tour found departing Anchorage itself (alaska.org helicopter flightseeing listing: Alpine Air = Girdwood, Alaska Helicopter Tours = Palmer base).
 - "$60 to $130" gap: $459 (Viator 30-min) vs $520 (GYG cheapest landing) = $61; ~$345 (alaska.org listing of Alpine Air's 30-min flight) vs $479 (AHT direct landing) = ~$134.
 -->

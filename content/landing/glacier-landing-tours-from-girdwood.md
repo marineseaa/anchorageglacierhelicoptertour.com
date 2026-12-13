@@ -37,7 +37,7 @@ All three Girdwood tours leave from the Alpine Air Alaska hangar at Girdwood Air
 
 Note the **two-passenger minimum**. Solo travellers cannot simply book online — call the operator, who will tell you which departures already have someone on them. Arrive fifteen minutes early for the briefing.
 
-**[Helicopter Glacier Dogsledding Tour](/tours/anchorage-helicopter-glacier-dogsledding-tour/)** — flies up to Punchbowl Glacier, a snowfield at around 3,200 feet, where Mitch Seavey's IdidaRide kennel keeps a summer camp. Roughly 85 minutes on the snow: a sled run with a musher guide, a tour of the camp, and time with the dogs and the summer puppies. Outer layers and boots are provided at the hangar, so you do not need to arrive dressed for a glacier. Groups capped at ten. From $769 through {{< gyg-link tour="1079145" >}}Anchorage: Helicopter Glacier Dogsledding Tour{{< /gyg-link >}}.
+**[Helicopter Glacier Dogsledding Tour](/tours/anchorage-helicopter-glacier-dogsledding-tour/)** — flies up to Punchbowl Glacier, a snowfield at around 3,200 feet, where Mitch Seavey's IdidaRide kennel keeps a summer camp. Roughly 85 minutes on the snow: a sled run with a musher guide, a tour of the camp, and time with the dogs and the summer puppies. Outer layers and boots are provided at the hangar, so you do not need to arrive dressed for a glacier. Groups capped at ten. From $819 through {{< gyg-link tour="1079145" >}}Anchorage: Helicopter Glacier Dogsledding Tour{{< /gyg-link >}}.
 
 ## What Girdwood does not give you
 

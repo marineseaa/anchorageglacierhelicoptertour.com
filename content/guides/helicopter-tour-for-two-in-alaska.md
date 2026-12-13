@@ -102,7 +102,7 @@ There's no flat "couple's rate" — you're paying for two individual seats, so t
 |---|---:|---:|
 | [From Palmer](/tours/from-palmer-knik-glacier-helicopter-tour/) | $520 | **$1,040** |
 | [Flagship landing tour](/tours/anchorage-knik-glacier-helicopter-tour-with-landing/) | $522 | **$1,044** |
-| [Girdwood dog sledding](/tours/anchorage-helicopter-glacier-dogsledding-tour/) | $769 | **$1,538** |
+| [Girdwood dog sledding](/tours/anchorage-helicopter-glacier-dogsledding-tour/) | $819 | **$1,638** |
 | [Grand Knik tour, 3 landings](/tours/anchorage-grand-knik-glacier-helicopter-tour-with-landings/) | $762 | **$1,524** |
 | [Knik valley dog sledding](/tours/anchorage-area-helicopter-and-glacier-dogsled-tour/) | $816 | **$1,632** |
 | [90-min flight, 2 landings](/tours/anchorage-90-min-flight-with-2-landings/) | $844 | **$1,688** |
@@ -192,7 +192,7 @@ $520pp, forty-five minutes on the ice — the most ice time of any tour on this 
 
 ### Best bucket-list trip: helicopter + dog sledding
 
-For couples who'd rather spend the private-flight premium on a second experience entirely. The [Knik valley dog sled tour](/tours/anchorage-area-helicopter-and-glacier-dogsled-tour/) gives a full hour with the team for $816pp; the [Girdwood version](/tours/anchorage-helicopter-glacier-dogsledding-tour/) lands on Punchbowl with Mitch Seavey's IdidaRide kennel for $769pp. Choose this if you both already want to go dog sledding — not simply because it sounds like the premium option.
+For couples who'd rather spend the private-flight premium on a second experience entirely. The [Knik valley dog sled tour](/tours/anchorage-area-helicopter-and-glacier-dogsled-tour/) gives a full hour with the team for $816pp; the [Girdwood version](/tours/anchorage-helicopter-glacier-dogsledding-tour/) lands on Punchbowl with Mitch Seavey's IdidaRide kennel for $819pp. Choose this if you both already want to go dog sledding — not simply because it sounds like the premium option.
 
 ---
 

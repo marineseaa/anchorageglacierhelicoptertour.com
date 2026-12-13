@@ -320,7 +320,7 @@ Your flight may end in the afternoon, but winter dusk comes early. A confirmed r
 
 ### Group and holiday logistics
 
-Thanksgiving, Christmas and New Year can bring short office hours, thinner staff and different transport arrangements, and Alpine Air doesn't fly on Thanksgiving or Christmas. If your visit falls near a holiday, confirm both the flight and the transfer, along with the contact number for the day.
+Thanksgiving, [Christmas and New Year](/guides/christmas-new-years-glacier-helicopter-tours-near-anchorage/) can bring short office hours, thinner staff and different transport arrangements, and Alpine Air doesn't fly on Thanksgiving or Christmas. If your visit falls near a holiday, confirm both the flight and the transfer, along with the contact number for the day.
 
 ## Month-by-month transportation advice: November to February
 

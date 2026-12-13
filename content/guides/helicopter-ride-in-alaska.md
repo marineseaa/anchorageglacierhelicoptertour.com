@@ -333,7 +333,7 @@ A slightly more expensive tour can be better value if it includes:
 - a smaller or more specialised experience;
 - an activity you'd otherwise book separately, like dog sledding or ice climbing.
 
-Likewise, don't automatically pay for the longest tour available. If what you really want is **"fly over Alaska and stand on a glacier,"** a relatively simple landing flight — the [Palmer tour](/tours/from-palmer-knik-glacier-helicopter-tour/) at $520, or the [flagship tour](/tours/anchorage-knik-glacier-helicopter-tour-with-landing/) at $522 — delivers exactly that without turning it into a half-day expedition. Save the $769-and-up activity tours for when a specific add-on, like dog sledding or ice climbing, is actually the reason you're booking.
+Likewise, don't automatically pay for the longest tour available. If what you really want is **"fly over Alaska and stand on a glacier,"** a relatively simple landing flight — the [Palmer tour](/tours/from-palmer-knik-glacier-helicopter-tour/) at $520, or the [flagship tour](/tours/anchorage-knik-glacier-helicopter-tour-with-landing/) at $522 — delivers exactly that without turning it into a half-day expedition. Save the $816-and-up activity tours for when a specific add-on, like dog sledding or ice climbing, is actually the reason you're booking.
 
 ---
 
@@ -351,7 +351,7 @@ For a first visit around Anchorage, we'd generally choose a **helicopter tour wi
 
 ### How much is a helicopter ride in Alaska?
 
-Near Anchorage, glacier tours run $520 to $1,470 per person. A straight landing flight is $520–$844; a guided half-day with dog sledding, paddleboarding or ice climbing runs $769–$1,470. Our [full cost guide](/guides/how-much-does-an-anchorage-glacier-helicopter-tour-cost/) breaks down exactly what each price band buys.
+Near Anchorage, glacier tours run $520 to $1,470 per person. A straight landing flight is $520–$844; a guided half-day with dog sledding, paddleboarding or ice climbing runs $816–$1,470. Our [full cost guide](/guides/how-much-does-an-anchorage-glacier-helicopter-tour-cost/) breaks down exactly what each price band buys.
 
 ### Can you land on a glacier in Alaska by helicopter?
 
