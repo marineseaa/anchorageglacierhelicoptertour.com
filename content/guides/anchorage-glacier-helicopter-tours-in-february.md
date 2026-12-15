@@ -302,7 +302,7 @@ Read [best winter glacier photography tours near Anchorage](/guides/best-winter-
 
 ## February 14: can you book a Valentine's Day glacier helicopter tour?
 
-You can if a seat is free on the day. February 14 falls inside the season of the year-round scenic flights and the two winter tours, and a glacier landing is a memorable idea for a couple. Some operators offer private flights or special-occasion arrangements, but what's available and what's included has to be confirmed with each one.
+You can if a seat is free on the day. February 14 falls inside the season of the year-round scenic flights and the two winter tours, and a glacier landing is a memorable idea for a couple. Some operators offer private flights or special-occasion arrangements, but what's available and what's included has to be confirmed with each one. Our guide to [romantic glacier helicopter tours in winter](/guides/romantic-glacier-helicopter-tours-alaska/) compares the private packages and their prices.
 
 A single landing suits a shared first helicopter ride; several stops give you more photo spots; a private flight may suit a proposal better, if the operator can arrange it safely.
 

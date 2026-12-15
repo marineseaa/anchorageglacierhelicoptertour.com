@@ -204,11 +204,11 @@ It can be — the scenery does most of the work, and you don't need anything bey
 
 ## Planning a Helicopter Proposal Near Anchorage
 
-It can be an exceptional location for one — but a glacier proposal needs more planning than carrying a ring onto a standard shared tour.
+It can be an exceptional location for one — but a glacier proposal needs more planning than carrying a ring onto a standard shared tour. Our [winter proposal and Valentine's Day guide](/guides/romantic-glacier-helicopter-tours-alaska/) has the private packages, photographer options and prices.
 
 **Call ahead and tell the operator what you're planning.** Coordinating with the pilot in advance is what actually gives you control over timing and the landing spot — don't try to manage it silently.
 
-**Ask about a private or small-group arrangement.** This removes the biggest uncertainty: strangers sharing the moment. None of the nine tours here lists this as a standard option, so it takes a direct call, not a normal booking.
+**Ask about a private or small-group arrangement.** This removes the biggest uncertainty: strangers sharing the moment. None of the nine tours here is sold as a private proposal flight, but Outbound Heli sells one directly from $1,700 and Alaska Helicopter Tours has a private celebration flight from $2,700.
 
 **Have a weather backup.** Every flight near Anchorage is weather-dependent, and low cloud or wind can delay a flight at any hour. Think in terms of "propose during our Alaska helicopter flight," not "propose at this exact spot at this exact time."
 

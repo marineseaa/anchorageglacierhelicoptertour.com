@@ -33,7 +33,7 @@ These are the lowest prices we found for each kind of helicopter tour near Ancho
 | **Longer, multi-landing flight** | **$762** (three landings, two hours) | More scenery and several stops |
 | **Helicopter + dog sledding** | **$816 to $819** | Two bucket-list experiences in one |
 | **Guided glacier activity** | **$1,416 to $1,470** (ice climbing, paddleboarding) | A half-day on the glacier with guides |
-| **Private flight** | **from $825**, sold directly by the operator | Couples and special occasions |
+| **Private flight** | **from $1,700** for a private proposal flight with Outbound Heli; **$2,700** for a private celebration flight with Alaska Helicopter Tours, both booked directly | Couples and special occasions |
 
 In practice:
 
@@ -318,7 +318,7 @@ If dog sledding is your dream, the more expensive combination can be excellent v
 
 **Glacier dog sledding:** from **$1,632 to $1,638 for two**, depending on whether you fly from Girdwood or the Knik valley.
 
-Add transport if you aren't driving. Our [guide to helicopter tours for two](/guides/helicopter-tour-for-two-in-alaska/) goes through every tour for a couple.
+Add transport if you aren't driving. Our [guide to helicopter tours for two](/guides/helicopter-tour-for-two-in-alaska/) goes through every tour for a couple, and our guide to [romantic winter flights and proposals](/guides/romantic-glacier-helicopter-tours-alaska/) covers private packages and photographers.
 
 ## How much should a family budget?
 
@@ -443,7 +443,7 @@ For most first-time visitors, a shared single-landing glacier tour at about $480
 
 <!-- GK-AUDIT
 - Source: new-articles/08-cheap-helicopter-tours-in-alaska.md (published 2026-10-03, run 4). Built as a new page, not merged into the cost guide: the cost guide answers "how much" across this site's price bands; this page answers "what is the cheapest tour worth booking and how to save", and links to the cost guide for the bands.
-- Source figures replaced with verified ones: "$375" scenic flight -> $459 (Viator 85337P1, API 2026-10-03; alaska.org lists Alpine Air's own price lower, ~$345, not used as a headline); "$479" Knik landing kept and attributed to the operator's own site (alaskahelicoptertours.com/glacier-tours/, 2026-10-03); "$699" multi-landing and dogsledding -> $762 / $816-$819 on GYG ($749 direct for both at AHT); "$825+ private" = AHT Weddings & Elopements / Family Celebrations "from $825" (alaskahelicoptertours.com/anchorage/).
+- Source figures replaced with verified ones: "$375" scenic flight -> $459 (Viator 85337P1, API 2026-10-03; alaska.org lists Alpine Air's own price lower, ~$345, not used as a headline); "$479" Knik landing kept and attributed to the operator's own site (alaskahelicoptertours.com/glacier-tours/, 2026-10-03); "$699" multi-landing and dogsledding -> $762 / $816-$819 on GYG ($749 direct for both at AHT); "$825+ private" was replaced 2026-12-15: AHT Weddings & Elopements and Special Moments both show "from $2,700" (alaskahelicoptertours.com/weddings-elopements/ and /family-celebrations/), Outbound Surprise Proposal from $1,700 (outboundheli.com/helicopter-elopement-packages/).
 - $1,049 Glacier Swim & Hike and $1,349 heli-paddleboarding direct prices: alaskahelicoptertours.com (2026-10-03); not used as table headlines.
 - Alpine Air shuttle $75/pp round trip; full refund or rebook on weather cancellation — alpineairalaska.com/faq/.
 - GYG live 2026-10-03 (?currency=USD): 492083 $520 4.92/34; 147264 $522 4.99/89; 412333 $762 4.98/25; 1079145 $819 (2026-12-13); 147273 $816; 412355 $1,416; 412348 $1,470; 1107685 $620 4.93/14. Cancellation windows, $350 second-aircraft charge and lap-infant rule: data/gyg_anchorage_glacier_helicopter_10offers.json.
