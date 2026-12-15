@@ -457,5 +457,3 @@ Whichever you pick, get the operator to confirm six things: the winter dates, sl
 - [Knik Glacier Helicopter Tours in Winter](/guides/knik-glacier-helicopter-tours-in-winter/)
 - [Winter Helicopter Tour Prices near Anchorage](/guides/winter-helicopter-tour-prices-near-anchorage/)
 - [Winter Shuttle and Pickup Guide for Anchorage Glacier Flights](/guides/anchorage-glacier-helicopter-tours-with-transportation-winter-shuttle-pickup-guide/)
-
-*Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

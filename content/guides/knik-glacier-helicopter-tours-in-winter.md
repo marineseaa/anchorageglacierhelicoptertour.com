@@ -318,7 +318,3 @@ You can fly to Knik Glacier by helicopter in November, December, January or Febr
 For a short trip, choose the year-round {{< gyg-link tour="147264" >}}Knik Glacier Landing{{< /gyg-link >}}. For a longer flight with a clear list of winter landing alternatives, compare Outbound's {{< gyg-link tour="492083" >}}Knik Glacier Explorer{{< /gyg-link >}}. For several viewpoints on the ground, look at {{< gyg-link tour="412333" >}}Grand Knik{{< /gyg-link >}}. And for guided access to ice caves or ice climbing, book a dedicated winter tour instead of a standard landing. Our guide to the [best Knik Glacier tour in winter](/guides/best-knik-glacier-helicopter-tour-in-winter-single-vs-grand-vs-guided/) sets these options side by side with their prices.
 
 [Explore Knik Glacier helicopter tours and compare booking options](/knik-glacier-helicopter-tours/).
-
----
-
-*Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

@@ -429,5 +429,3 @@ A Matanuska guided walk by road avoids the helicopter. Glacier terrain can still
 - [Winter glacier helicopter tours from Anchorage](/guides/winter-glacier-helicopter-tours-from-anchorage/): every winter option in one guide.
 - [Can you visit a glacier near Anchorage in winter?](/guides/can-you-visit-a-glacier-near-anchorage-in-winter/)
 - [Winter glacier landing vs ice cave tour](/guides/winter-glacier-landing-vs-ice-cave-tour-alaska/)
-
-*Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

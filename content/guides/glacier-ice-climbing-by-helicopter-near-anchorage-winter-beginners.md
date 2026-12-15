@@ -401,7 +401,3 @@ Outbound Heli Adventures is the first trip to look at if everyone is 16 or older
 If you like the idea of standing on an Alaska glacier but not the climbing, a standard landing or a guided winter glacier walk will suit you better.
 
 Explore the options: <a href="https://outboundheli.com/ice-climbing/" target="_blank" rel="nofollow noopener">Outbound Knik Glacier Ice Climbing</a> · <a href="https://www.alaskahelicoptertours.com/glacier-ice-climbing/" target="_blank" rel="nofollow noopener">Alaska Helicopter Tours private ice climbing</a> · [Compare Knik Glacier helicopter tours](/knik-glacier-helicopter-tours/)
-
----
-
-*How we checked: prices, ages, season dates and inclusions were read on the operators' websites on November 1, 2026, and Alaska Helicopter Tours' ice-climbing price and season were rechecked on November 7, 2026. We have not taken these tours ourselves. Rates, dates, product names, age rules and inclusions can change, and this guide compares published offers, not live availability. Some booking links on this website earn us a commission, at no extra cost to you.*

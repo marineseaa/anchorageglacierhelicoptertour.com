@@ -319,5 +319,3 @@ One question settles it: would you be happy with the day if you never went insid
 - {{< gyg-link tour="492083" >}}From Palmer: Knik Glacier Helicopter Tour{{< /gyg-link >}} (Outbound's Knik Glacier Explorer): year-round flight and landing, $520 on GetYourGuide, rated 4.9 from over 35 reviews.
 - <a href="https://outboundheli.com/winter-ice-cave-adventure/" target="_blank" rel="nofollow noopener">Winter Ice Cave Adventure</a> (Outbound Heli): dedicated ice cave trip, December to March, from $599 on the operator's site.
 - <a href="https://www.alaskahelicoptertours.com/winter-glacier-exploration/" target="_blank" rel="nofollow noopener">Winter Glacier Exploration</a> (Alaska Helicopter Tours): guided glacier walk, December 15 to March 14, from $1,049; ice cave formations not guaranteed.
-
-*Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

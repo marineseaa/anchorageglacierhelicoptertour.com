@@ -407,5 +407,3 @@ Cancellation, rebooking and refund rules vary by operator and booking site, so r
 - [Winter Helicopter Tour Prices near Anchorage](/guides/winter-helicopter-tour-prices-near-anchorage/)
 - [Best Time for an Anchorage Glacier Helicopter Tour](/guides/best-time-for-an-anchorage-glacier-helicopter-tour/)
 - [One Day in Anchorage in Winter with a Glacier Helicopter Tour](/guides/one-day-in-anchorage-in-winter-glacier-helicopter-tour/)
-
-*Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

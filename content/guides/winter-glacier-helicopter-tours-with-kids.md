@@ -421,5 +421,3 @@ Next steps: [compare winter glacier helicopter tours from Anchorage](/guides/win
 - [Winter helicopter tour prices near Anchorage](/guides/winter-helicopter-tour-prices-near-anchorage/)
 - [Anchorage winter shuttle and pickup guide](/guides/anchorage-glacier-helicopter-tours-with-transportation-winter-shuttle-pickup-guide/)
 - [Do glacier helicopter tours fly in snow?](/guides/do-glacier-helicopter-tours-fly-in-snow-winter-weather-delays-cancellations/)
-
-*Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

@@ -355,7 +355,3 @@ If you can take only one helicopter trip in winter, start with what you want to 
 For a more specialized winter day, read our guides to [ice caves and other winter glacier tours](/guides/winter-glacier-helicopter-tours-from-anchorage/) and [beginner ice climbing by helicopter](/guides/glacier-ice-climbing-by-helicopter-near-anchorage-winter-beginners/). If you are still choosing across all seasons, our guide to [which Anchorage glacier helicopter tour is right for you](/guides/which-anchorage-glacier-helicopter-tour-is-right-for-you/) compares every tour on this site.
 
 Check the dates, the final price and the cancellation policy before you commit, because the only free departure may clash with your transport or give you less time on the ground than you expected.
-
----
-
-*How we checked: tour details were read on the operators' official pages on November 1, 2026, and Winter Glacier Exploration's price and season were rechecked on November 7, 2026; GetYourGuide and Viator prices and ratings were read in November 2026. We have not flown these itineraries ourselves. Some booking links on this website earn us a commission, at no extra cost to you.*

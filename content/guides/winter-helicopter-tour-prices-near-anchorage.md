@@ -320,5 +320,3 @@ Choose the experience before you chase a discount:
 - Ice climbing for an adventure with instruction and equipment.
 
 Then confirm what runs on your date, where it leaves from, the final total and the cancellation terms, because those tell you more about value than a starting price in a search result.
-
-*Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

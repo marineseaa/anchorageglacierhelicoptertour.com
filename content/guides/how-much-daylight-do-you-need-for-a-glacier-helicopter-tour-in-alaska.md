@@ -350,5 +350,3 @@ Before you book, compare the tour's real length and its live dates, then ask abo
 - [Knik Glacier helicopter tours in winter: can you still land on the ice?](/guides/knik-glacier-helicopter-tours-in-winter/)
 - [Winter helicopter tour prices near Anchorage](/guides/winter-helicopter-tour-prices-near-anchorage/)
 - [Do glacier helicopter tours fly in snow? Winter weather and cancellations](/guides/do-glacier-helicopter-tours-fly-in-snow-winter-weather-delays-cancellations/)
-
-*Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

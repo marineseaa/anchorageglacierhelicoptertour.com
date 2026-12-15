@@ -430,7 +430,3 @@ Ask the seller or operator:
 6. **If no cave is safe to enter on my date, what do I get instead, and can I rebook or get a refund?**
 
 **Ready to choose a flight?** Start with our [Knik Glacier helicopter tour comparison](/knik-glacier-helicopter-tours/), then confirm that the tour you want runs on your winter date. For a short first flight, the [Knik Glacier landing tour on our homepage](/) is the place to start; for ice caves or other winter specialty tours, check the operator's own product page, because a standard landing doesn't include them.
-
----
-
-*How we checked: tour descriptions, starting prices and season dates were read on November 2, 2026 from the operators' websites and on GetYourGuide; the ice-climbing, ice-cave and minimum-group details were rechecked on November 4, 2026. We have not taken or inspected these tours ourselves. Dates, routes, ice formations, prices and inclusions can change. Some booking links on this website earn us a commission, at no extra cost to you.*

@@ -396,5 +396,3 @@ For a single winter day in Anchorage, book a confirmed late-morning or midday gl
 Choose Girdwood if you're staying near Alyeska or want its glacier-and-mountain scenery. Pick Grand Knik or another multi-landing flight when aerial photos and varied remote stops matter more than time in the city. Save ice climbing and long guided glacier trips for a day you can give the whole daylight window to.
 
 Check winter dates for the {{< gyg-link tour="147264" >}}Knik Glacier Landing{{< /gyg-link >}} or the {{< gyg-link tour="492083" >}}Knik Glacier Explorer{{< /gyg-link >}}, and confirm the transfer, passenger rules and cancellation terms on the booking page, because pickup points and schedules can change.
-
-*Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators and have not taken every tour listed.*

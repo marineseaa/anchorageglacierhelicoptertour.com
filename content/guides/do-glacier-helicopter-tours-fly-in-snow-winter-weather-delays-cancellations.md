@@ -364,5 +364,3 @@ To give a winter flight the best chance of fitting your trip:
 - Wait for the operator's weather decision instead of canceling on a forecast.
 
 Ready to choose a tour? Start with our [winter glacier helicopter tours from Anchorage](/guides/winter-glacier-helicopter-tours-from-anchorage/) comparison. For specific trips, see our [Knik Glacier winter landing guide](/guides/knik-glacier-helicopter-tours-in-winter/), [winter tour prices](/guides/winter-helicopter-tour-prices-near-anchorage/) and [winter transportation guide](/guides/anchorage-glacier-helicopter-tours-with-transportation-winter-shuttle-pickup-guide/).
-
-*Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. Booking and weather decisions rest with the operator under its current terms.*

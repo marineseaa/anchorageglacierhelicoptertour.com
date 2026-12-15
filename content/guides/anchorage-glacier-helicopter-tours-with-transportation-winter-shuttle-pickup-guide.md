@@ -518,5 +518,3 @@ Without a car in winter, start with the trip you want, Knik Glacier from Palmer 
 Before you pay, confirm the pickup point, pickup time, that the transfer runs on your date, the ride back, the final price and the weather cancellation terms. Then a one-hour helicopter tour becomes a winter day out you can plan.
 
 **Ready to compare the flights themselves?** Start with our [winter glacier helicopter tour options](/guides/winter-glacier-helicopter-tours-from-anchorage/) and [winter pricing guide](/guides/winter-helicopter-tour-prices-near-anchorage/), then check the operators' booking pages for the flight and the transfer on your date.
-
-*Disclosure: some tour links on this site are affiliate links. If you book through one, we may earn a commission at no extra cost to you. We don't represent the tour operators, and transfer fees are charged separately from tour prices.*
