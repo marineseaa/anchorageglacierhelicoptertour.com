@@ -205,7 +205,7 @@ Don't overpack one day. If your flight runs late, a late-night aurora trip can l
 
 ## What else to see in Anchorage after the flight
 
-Your best second activity is low-risk: close to your hotel, or easy to cancel.
+Your best second activity is low-risk: close to your hotel, or easy to cancel. If you're in town between February 25 and March 7, 2027, see our guide to [pairing a glacier flight with Fur Rondy](/guides/fur-rondy-2027-anchorage-glacier-helicopter-adventure/), Anchorage's winter festival.
 
 ### Anchorage Museum
 

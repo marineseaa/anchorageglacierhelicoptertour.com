@@ -312,7 +312,7 @@ Days are longer than in December by mid-February, but leave a margin between the
 
 ## Late February: can you combine Fur Rondy with a glacier helicopter tour?
 
-Yes, as a separate daytime trip. <a href="https://furrondy.net/" target="_blank" rel="noopener">Fur Rondy</a>, Anchorage's winter festival, runs from February 25 to March 7, 2027, with snow sculptures, races and other events downtown.
+Yes, as a separate daytime trip. <a href="https://furrondy.net/" target="_blank" rel="noopener">Fur Rondy</a>, Anchorage's winter festival, runs from February 25 to March 7, 2027, with snow sculptures, races and other events downtown. Our [Fur Rondy 2027 helicopter planning guide](/guides/fur-rondy-2027-anchorage-glacier-helicopter-adventure/) shows which days to fly around the parade, the sled dog races and the Iditarod start.
 
 Book the helicopter tour on a day with a free block of daylight, and keep the evening or another day for the festival. A Palmer tour isn't a quick stop downtown: add the drive or shuttle, check-in, the tour and the return. If you want a particular Fur Rondy event, check its published start time instead of assuming it comes after your flight.
 
@@ -432,7 +432,7 @@ February 14 is inside the year-round season, but seats, private flights and spec
 
 ### Can I book a glacier helicopter tour during Fur Rondy?
 
-Yes, as a separate booking. Fur Rondy runs from February 25 to March 7, 2027. The tours leave from outside downtown, so leave enough time for the transfer and the festival events.
+Yes, as a separate booking. Fur Rondy runs from February 25 to March 7, 2027. The tours leave from outside downtown, so leave enough time for the transfer and the festival events, and see our [day-by-day Fur Rondy guide](/guides/fur-rondy-2027-anchorage-glacier-helicopter-adventure/) before you pick a date.
 
 ### Will I see the Northern Lights during a glacier helicopter flight?
 

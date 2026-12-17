@@ -174,7 +174,7 @@ January suits ice caves and guided glacier walks well. Ice climbing also runs, b
 
 By February, Anchorage gains daylight quickly while the landscape stays wintry. That makes it a good month for a glacier flight, an ice-cave trip or a guided walk. All three winter specialty tours are scheduled through February and March, with ice climbing still on request.
 
-**How to plan it:** try an ice-cave tour for something you can only do in winter, and book the flight early in your stay to leave room for a weather delay. Our [February guide](/guides/anchorage-glacier-helicopter-tours-in-february/) covers that month's tours and daylight.
+**How to plan it:** try an ice-cave tour for something you can only do in winter, and book the flight early in your stay to leave room for a weather delay. Our [February guide](/guides/anchorage-glacier-helicopter-tours-in-february/) covers that month's tours and daylight, and our [Fur Rondy 2027 guide](/guides/fur-rondy-2027-anchorage-glacier-helicopter-adventure/) helps you fit a flight around the festival from February 25 to March 7.
 
 ## How much do winter glacier helicopter tours cost?
 
