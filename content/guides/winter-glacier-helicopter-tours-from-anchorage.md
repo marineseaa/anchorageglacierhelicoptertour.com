@@ -5,8 +5,8 @@ description: "Compare winter glacier helicopter tours near Anchorage for 2026–
 keywords: ["winter glacier helicopter tours anchorage","anchorage helicopter tour winter","knik glacier winter tours","alaska ice cave helicopter tour","winter glacier exploration anchorage","knik glacier ice cave tour","knik glacier snowshoeing","glacier ice climbing anchorage"]
 type: "guides"
 date: 2026-11-02
-dateModified: "November 2026"
-dateModifiedISO: "2026-11-24"
+dateModified: "December 2026"
+dateModifiedISO: "2026-12-25"
 featuredTourId: 147264
 relatedFAQ: "What is the best month for a glacier helicopter tour near Anchorage?"
 autoWidgetTitle: "More glacier tours around Anchorage"
@@ -340,11 +340,15 @@ Alaska Helicopter Tours describes its glacier dogsled camps as a summer operatio
 
 If mushing is essential to your trip, book it as its own winter activity. A glacier helicopter landing in winter does not come with a dog team.
 
-## Can you combine a glacier tour with the Northern Lights?
+## Can you see the Northern Lights on a glacier helicopter tour?
 
-Yes, as two separate activities. Glacier helicopter tours fly in daylight, and you need a dark, clear sky for the aurora. A midday flight from Palmer followed by a ground-based aurora outing that night can work, as long as you allow for the drive, the cold and a possible weather delay. The aurora won't appear during the helicopter tour, and no ice-cave package includes aurora viewing.
+No. Glacier helicopter tours fly by day, and you need a dark sky to see the aurora. We found no night or aurora helicopter tour from Anchorage, Palmer or Girdwood, and no ice-cave trip in this guide includes aurora viewing. In winter, Outbound says it is [allowed to fly only in daylight](https://outboundheli.com/faqs/). On January 15, 2027, for example, the first three tours in this guide start between 11 a.m. and 2:15 p.m.
 
-On a short visit, keep the day after your flight free as a weather backup instead of filling it with another booked tour.
+You can still do both on one trip, as two bookings. Alaska's aurora season runs [from about August 21 to April 21](https://www.gi.alaska.edu/monitors/aurora-forecast), and the best hours are usually the three or four around midnight. Those dates and hours are given for Fairbanks and the Interior, so use them as a guide for Anchorage. The sky also has to be at least partly clear.
+
+The simplest plan is a midday flight from Palmer, a rest in Anchorage, then a ground tour with hotel pickup. Alaska Photo Treks runs the {{< gyg-link tour="548318" >}}Aurora Quest northern lights tour{{< /gyg-link >}} (from $295 direct, $325 on GetYourGuide; rated 4.5 from more than 40 reviews). It [leaves between about 9 and 11 p.m. from mid-August to late April](https://alaskaphototreks.com/treks/anchorage-aurora-quest/), lasts six to eight hours and takes guests aged 12 and over. If the forecast is poor and the tour doesn't run, you can reschedule or get a refund. If it runs and you see no aurora, you are offered a free second tour, not your money back.
+
+You may not be back at your hotel until 3 a.m. or later, so don't book a helicopter flight for the next morning. If you have two or more nights, fly on the first clear day and keep the other evenings open for the aurora. That also leaves a spare day if the weather cancels your flight. Our [one-day winter plan for Anchorage](/guides/one-day-in-anchorage-in-winter-glacier-helicopter-tour/) shows how the daytime part fits together.
 
 ## Other ways to see blue ice in winter
 
@@ -397,6 +401,10 @@ The policy depends on the operator and the booking platform. Alaska Helicopter T
 ### Is February better than December for a winter glacier flight?
 
 February has more daylight, which makes flights easier to schedule, and still has snowy scenery. December has fewer daylight hours for the operators to work with. Neither month promises better flying weather on your date.
+
+### Is there a night helicopter tour to see the Northern Lights near Anchorage?
+
+We found none from Anchorage, Palmer or Girdwood. Book a daytime glacier flight and a separate ground-based aurora tour that leaves Anchorage late in the evening. No tour can promise that the aurora will appear.
 
 ### Will I definitely go inside a blue ice cave?
 

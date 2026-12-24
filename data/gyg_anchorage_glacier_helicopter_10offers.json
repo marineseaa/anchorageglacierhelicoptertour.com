@@ -2385,5 +2385,43 @@
     "linkOnly": true,
     "linkOnlyNote": "Ground winter dog-sled ride (Willow, November to April at the operator), linked from guide prose only; alt-tours-grid skips linkOnly entries. Rating/reviews from the GYG partner snapshot. Added 2026-11-20.",
     "ratingsCheckedAt": "2026-11-20"
+  },
+  {
+    "id": 548318,
+    "title": "Aurora Quest: Anchorage Northern Lights Tour",
+    "url": "https://www.getyourguide.com/anchorage-l978/anchorage-aurora-borealis-northern-lights-photo-tour-t548318/",
+    "location": "Anchorage",
+    "startingPrice": 325,
+    "basePrice": 325.0,
+    "formattedStartingPrice": "$325",
+    "formattedBasePrice": "$325",
+    "currency": "USD",
+    "pricePrefix": "From",
+    "priceSuffix": "per person",
+    "priceCategory": "per person",
+    "rating": 4.5,
+    "formattedRating": "4.5",
+    "reviewCount": 46,
+    "duration": "6 hours",
+    "freeCancellation": true,
+    "cancellationDescription": "Cancel up to 24 hours in advance for a full refund",
+    "includes": [
+      "Hotel pickup and drop-off",
+      "Light snacks",
+      "Water",
+      "Hot drink (hot cocoa, apple cider, tea, or coffee)",
+      "Hand warmers",
+      "Toe warmers",
+      "Admission to any state parks entered"
+    ],
+    "excludes": [
+      "Camera (available for rent)",
+      "Pickup from Girdwood",
+      "Tips"
+    ],
+    "provider": "Alaska Photo Treks",
+    "linkOnly": true,
+    "linkOnlyNote": "Ground aurora tour, linked from guide prose only; alt-tours-grid skips linkOnly entries. Added 2026-12-25.",
+    "ratingsCheckedAt": "2026-12-25"
   }
 ]

@@ -188,7 +188,7 @@ The [winter glacier landing vs ice cave tour guide](/guides/winter-glacier-landi
 
 ## Can you combine a glacier helicopter tour with the northern lights?
 
-Yes, as two separate activities, never as one guaranteed experience. Glacier flights need daylight. Aurora viewing needs darkness, clear enough skies and auroral activity, and Anchorage-area aurora outings usually leave after dinner or late at night.
+Yes, as two separate activities, never as one guaranteed experience. Glacier flights need daylight. Aurora viewing needs darkness, clear enough skies and auroral activity, and Anchorage-area aurora outings usually leave after dinner or late at night. Our winter guide has a [northern lights tour from Anchorage](/guides/winter-glacier-helicopter-tours-from-anchorage/#can-you-see-the-northern-lights-on-a-glacier-helicopter-tour) that you can book.
 
 If you have the energy for a long day, one possible order is:
 

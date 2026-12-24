@@ -314,7 +314,7 @@ Don't assume it does. Civil twilight tells you how much light there is, but a to
 
 ### Can I take a helicopter to see the Northern Lights from Anchorage?
 
-Not on a standard Knik Glacier flight: sightseeing and landing flights run in the daytime and are not aurora tours. Plan a separate evening or night northern-lights outing if you want to see them; a sighting is never guaranteed.
+Not on a standard Knik Glacier flight: sightseeing and landing flights run in the daytime and are not aurora tours. Plan a separate [northern lights tour from Anchorage](/guides/winter-glacier-helicopter-tours-from-anchorage/#can-you-see-the-northern-lights-on-a-glacier-helicopter-tour) in the evening or at night if you want to see them; a sighting is never guaranteed.
 
 ### Do glacier tours leave directly from Anchorage?
 
