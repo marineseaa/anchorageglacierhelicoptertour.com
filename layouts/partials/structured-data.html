@@ -93,6 +93,15 @@
   ]
 }
 </script>
+{{ if and $isLanding (not $page.IsSection) }}{{/* mirrors breadcrumb-landing.html (O219) */}}
+{{ $base := strings.TrimSuffix "/" $site.BaseURL }}
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" (slice
+  (dict "@type" "ListItem" "position" 1 "name" "Home" "item" (printf "%s/" $base))
+  (dict "@type" "ListItem" "position" 2 "name" ($site.Params.toursBreadcrumbLabel | default "Tours") "item" (printf "%s/tours/" $base))
+  (dict "@type" "ListItem" "position" 3 "name" ($page.Params.h1 | default $page.Title) "item" $page.Permalink)) | jsonify | safeJS }}
+</script>
+{{ end }}
 {{ else if eq .Page.Type "tour" }}
 {{/* Tour single → Product + Offer + AggregateRating so search shows rich-result
      stars/price. Tour looked up from the offers JSON by tourId. */}}

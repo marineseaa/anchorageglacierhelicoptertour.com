@@ -47,7 +47,7 @@
 <script>
 (function(){
   var cta = document.getElementById('sticky-cta');
-  var hero = document.getElementById('hero');
+  var hero = document.getElementById('hero') || document.querySelector('.guide-header') || document.querySelector('h1'); /* guides and tour pages have no #hero */
   var widget = document.getElementById('availability') || document.getElementById('guide-availability');
   if (!cta || !hero) return;
   var lastY = 0;
@@ -56,7 +56,7 @@
     var y = window.scrollY;
     scrollingDown = y > lastY;
     lastY = y;
-    var pastHero = y > hero.offsetHeight;
+    var pastHero = y > hero.offsetTop + hero.offsetHeight;
     var widgetVisible = false;
     if (widget) {
       var r = widget.getBoundingClientRect();
